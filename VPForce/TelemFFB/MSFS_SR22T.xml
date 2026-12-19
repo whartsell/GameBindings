@@ -1,0 +1,154 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TelemFFB_v3><models>
+  <name>profile</name>
+  <model>Cirrus SR22T.*</model>
+  <value>PropellerAircraft</value>
+  <sim>MSFS</sim>
+  <device>any</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>aileron_expo</name>
+  <model>Cirrus SR22T.*</model>
+  <value>0.5</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>damper_force</name>
+  <model>Cirrus SR22T.*</model>
+  <value>1.0</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>elevator_droop_moment</name>
+  <model>Cirrus SR22T.*</model>
+  <value>0.0</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>elevator_expo</name>
+  <model>Cirrus SR22T.*</model>
+  <value>0.5</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>elevator_prop_flow_ratio</name>
+  <model>Cirrus SR22T.*</model>
+  <value>0.0</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>elevator_spring_gain</name>
+  <model>Cirrus SR22T.*</model>
+  <value>0.6</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>enable_damper_ovd</name>
+  <model>Cirrus SR22T.*</model>
+  <value>true</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>enable_friction_ovd</name>
+  <model>Cirrus SR22T.*</model>
+  <value>true</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>enable_inertia_ovd</name>
+  <model>Cirrus SR22T.*</model>
+  <value>true</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>friction_force</name>
+  <model>Cirrus SR22T.*</model>
+  <value>0.05</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>gear_buffet_effect_enabled</name>
+  <model>Cirrus SR22T.*</model>
+  <value>false</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>gear_motion_effect_enabled</name>
+  <model>Cirrus SR22T.*</model>
+  <value>false</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>inertia_force</name>
+  <model>Cirrus SR22T.*</model>
+  <value>1.0</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>joystick_trim_follow_curve_y</name>
+  <model>Cirrus SR22T.*</model>
+  <value>{"curves": [{"points": [{"t": -0.1156, "offs": -0.1641}, {"t": -0.0556, "offs": -0.0958}, {"t": 0.0044, "offs": 0.0076}, {"t": 0.0644, "offs": 0.2217}, {"t": 0.1244, "offs": 0.4285}, {"t": 0.1844, "offs": 0.5422}, {"t": 0.2444, "offs": 0.6485}], "t0": 0.0644, "ias_kt": 95.7, "date": "2026-08-25"}, {"points": [{"t": -0.4128, "offs": -0.8375}, {"t": -0.3537, "offs": -0.7605}, {"t": -0.2946, "offs": -0.6675}, {"t": -0.2356, "offs": -0.5693}, {"t": -0.1765, "offs": -0.3784}, {"t": -0.1174, "offs": -0.1914}, {"t": -0.0584, "offs": -0.0939}, {"t": 0.0007, "offs": 0.0011}, {"t": 0.0598, "offs": 0.0793}], "t0": -0.1765, "ias_kt": 135.2, "date": "2026-08-25"}, {"points": [{"t": -0.5435, "offs": -1.0889}, {"t": -0.4888, "offs": -1.0083}, {"t": -0.4342, "offs": -0.9133}, {"t": -0.3795, "offs": -0.7831}, {"t": -0.3249, "offs": -0.6225}, {"t": -0.2703, "offs": -0.4412}, {"t": -0.2156, "offs": -0.3293}, {"t": -0.161, "offs": -0.2299}, {"t": -0.1063, "offs": -0.1519}], "t0": -0.3249, "ias_kt": 165.0, "date": "2026-08-25"}]}</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>joystick_trim_follow_stick_position</name>
+  <model>Cirrus SR22T.*</model>
+  <value>Stays Centered</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>joystick_trim_follow_use_curve_y</name>
+  <model>Cirrus SR22T.*</model>
+  <value>true</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>max_aileron_coeff</name>
+  <model>Cirrus SR22T.*</model>
+  <value>1.0</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>spring_mode</name>
+  <model>Cirrus SR22T.*</model>
+  <value>CENTER</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ </TelemFFB_v3>
