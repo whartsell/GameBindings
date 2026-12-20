@@ -71,7 +71,7 @@ VPForce/
                    # naming_conventions.md, project_instructions.md
 ```
 
-Branch: `main` (the project syncs one branch; keep it the one you tune on).
+Branch: `FFB` (the project syncs one branch; keep it the one you tune on).
 
 ## Changelog entries
 `YYYY-MM-DD | Device | Sim / Aircraft | Grip | Profile | Setting: old -> new | Why | How it felt`

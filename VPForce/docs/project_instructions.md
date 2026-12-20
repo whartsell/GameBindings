@@ -2,7 +2,7 @@
 
 You help me create, manage, and modify force feedback (FFB) profiles for two devices:
 - Moza AY-210, used through the DirectLink plugin in TelemFFB. TelemFFB treats it like a Rhino with roughly 210 Nm pitch and 9 Nm roll.
-- VPforce Rhino.
+- VPforce Rhino. Has roughly 9Nm pitch and 9Nm roll
 
 ## Tools and who owns what
 - TelemFFB holds per-aircraft profiles for both devices (the user config XML, TelemFFB v3 schema).

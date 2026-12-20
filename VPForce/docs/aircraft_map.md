@@ -1,6 +1,6 @@
 # Aircraft-to-Profile-to-Device Map
 
-Baseline: `userconfig_v3_1.xml` (2026-12-19). Device IDs are in `device_registry.md`. Tokens and naming are in `naming_conventions.md`.
+Baseline: `userconfig_v3.xml` (2026-12-19). Device IDs are in `device_registry.md`. Tokens and naming are in `naming_conventions.md`.
 Profiles in use: `Auto User` and `User Default`.
 Sims in use: MSFS 2024, X-Plane 12, DCS (DCS not yet configured).
 

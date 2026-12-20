@@ -15,6 +15,7 @@ Reference only. Do not invent or alter IDs. If an ID changes, list every affecte
 
 ### VPforce Rhino
 - Config ID format: raw HID path
+- Force scale: ~9Nm pitch, ~9Nm roll
 - ID (as TelemFFB displays it):
   `\\?\HID#VID_FFFF&PID_2055&MI_00#d&24b64830&0&0000#{4d1e55b2-f16f-11cf-88cb-001111000030}`
 - In the XML file, `&` is escaped as `&amp;` (e.g. `VID_FFFF&amp;PID_2055`). Keep that escaping when writing blocks.
