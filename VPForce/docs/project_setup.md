@@ -47,7 +47,7 @@ VPForce/
 
 ## Day-to-day tuning loop
 1. Describe the problem or change, naming the sim and aircraft (and device and grip for new aircraft).
-2. Claude gives changed XML blocks, a changelog line, and a commit message.
+2. Claude gives GUI steps and the values to set" and step 3 to "Change them in the TelemFFB GUI and test in the sim. On the Moza, test at reduced force first. Then close TelemFFB, and attach the saved XML so Claude can diff it.
 3. Paste the blocks into the XML and test in the sim. On the Moza, test at reduced force first.
 4. Add the changelog line to `changelog.md` with how it felt. Update `aircraft_map.md` if settings changed.
 5. Commit using the suggested message.

@@ -7,6 +7,7 @@ Newest entries at the top. One entry per change or tuning session.
 `YYYY-MM-DD | Device | Sim / Aircraft | Grip | Profile | Setting: old -> new | Why | How it felt`
 
 ## Entries
+2026-12-20 | Both | All | n/a | n/a | Project instructions: tuning workflow changed to GUI-first with XML diff afterward; XML-paste default removed | Avoid repeating GUI vs XML instructions; avoid logging guessed parameter names | n/a
 2026-12-19 | Moza | MSFS / PA24 | Moza_MA3F | Auto User | max_elevator_coeff: default (55%) -> 0.85, max_aileron_coeff: default (27%) -> 1.0 | Pattern forces felt too light; monitor showed 44% total elevator gain at 180 mph with the elevator at 70% | Great in pitch at 0.85; roll feels good at 1.0
 2026-12-19 | Both | All | Moza_MA3F | n/a | Docs corrected: PA24 aircraft_map row repaired, PA-24 open item updated, missing PA24 damper/inertia/droop entry added | Keep the knowledge base consistent with the XML | n/a
 2026-12-19 | Moza | MSFS / PA24 | Moza_MA3F | Auto User | damper_force: default -> 0.2, inertia_force: default -> 0.2 (damper/inertia overrides off -> on), elevator_droop_moment: default -> 0.1 | First tuning pass for a Comanche 250: smooth, moderate stabilator feel | 
