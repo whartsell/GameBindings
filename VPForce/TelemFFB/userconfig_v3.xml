@@ -48,9 +48,57 @@
   <active_profile>User Default</active_profile>
  </profileMappings>
  <models>
+  <name>damper_force</name>
+  <model>A2A Piper PA-24.*</model>
+  <value>0.2</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>elevator_droop_moment</name>
+  <model>A2A Piper PA-24.*</model>
+  <value>0.1</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>enable_damper_ovd</name>
+  <model>A2A Piper PA-24.*</model>
+  <value>true</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>enable_inertia_ovd</name>
+  <model>A2A Piper PA-24.*</model>
+  <value>true</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>inertia_force</name>
+  <model>A2A Piper PA-24.*</model>
+  <value>0.2</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
   <name>joystick_device</name>
   <model>A2A Piper PA-24.*</model>
   <value>dinput:{241127D0-A58A-11F1-8001-444553540000}</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>max_elevator_coeff</name>
+  <model>A2A Piper PA-24.*</model>
+  <value>0.85</value>
   <sim>MSFS</sim>
   <device>joystick</device>
   <profile>Auto User</profile>
