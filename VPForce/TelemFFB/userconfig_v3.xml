@@ -80,6 +80,22 @@
   <profile>Auto User</profile>
  </models>
  <models>
+  <name>engine_rumble_highrpm_intensity</name>
+  <model>A2A Piper PA-24.*</model>
+  <value>0.0315</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>engine_rumble_lowrpm_intensity</name>
+  <model>A2A Piper PA-24.*</model>
+  <value>0.056</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
   <name>inertia_force</name>
   <model>A2A Piper PA-24.*</model>
   <value>0.2</value>
