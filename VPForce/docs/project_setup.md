@@ -4,7 +4,7 @@ Reference for creating and maintaining the Claude project that manages Moza AY-2
 
 ## How it works
 - The git repo (`VPForce/`) is the source of truth. The project reads it through Claude's GitHub integration.
-- Claude can read the repo but cannot write to it. It gives you changed XML blocks, a changelog line, and a commit message. You apply and commit them, then sync.
+- Claude can read the repo but cannot write to it. It gives you GUI steps, then (after you attach the saved XML) a changelog line and a commit message based on the real diff. You commit them, then sync.
 - Only files (names and contents) on one branch are synced. No commit history or PRs.
 
 ## Repo layout
@@ -47,8 +47,8 @@ VPForce/
 
 ## Day-to-day tuning loop
 1. Describe the problem or change, naming the sim and aircraft (and device and grip for new aircraft).
-2. Claude gives GUI steps and the values to set" and step 3 to "Change them in the TelemFFB GUI and test in the sim. On the Moza, test at reduced force first. Then close TelemFFB, and attach the saved XML so Claude can diff it.
-3. Paste the blocks into the XML and test in the sim. On the Moza, test at reduced force first.
+2. Claude gives GUI steps and the values to set.
+3. Change them in the TelemFFB GUI and test in the sim. On the Moza, test at reduced force first. Then close TelemFFB and attach the saved XML so Claude can diff it against the previous version.
 4. Add the changelog line to `changelog.md` with how it felt. Update `aircraft_map.md` if settings changed.
 5. Commit using the suggested message.
 6. In the project, click "Sync now".
