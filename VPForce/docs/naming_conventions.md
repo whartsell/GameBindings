@@ -68,10 +68,10 @@ VPForce/
   Configurator/
     Moza_MA3F/     # one folder per grip
   docs/            # device_registry.md, aircraft_map.md, changelog.md,
-                   # naming_conventions.md, project_instructions.md
+                   # naming_conventions.md, project_instructions.md, project_setup.md
 ```
 
-Branch: `FFB` (the project syncs one branch; keep it the one you tune on).
+Branch: `main` (the project syncs one branch; keep it the one you tune on).
 
 ## Changelog entries
 `YYYY-MM-DD | Device | Sim / Aircraft | Grip | Profile | Setting: old -> new | Why | How it felt`
