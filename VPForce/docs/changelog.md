@@ -7,7 +7,7 @@ Newest entries at the top. One entry per change or tuning session.
 `YYYY-MM-DD | Device | Sim / Aircraft | Grip | Profile | Setting: old -> new | Why | How it felt`
 
 ## Entries
-
+2026-12-19 | Moza | MSFS / PA24 | Moza_MA3F | Auto User | max_elevator_coeff: default (55%) -> 0.85, max_aileron_coeff: default (27%) -> 1.0 | Pattern forces felt too light; monitor showed 44% total elevator gain at 180 mph with the elevator at 70% | Great in pitch at 0.85; roll feels good at 1.0
 2026-12-19 | Both | All | n/a | n/a | Naming conventions added (naming_conventions.md); Configurator configs named `<Grip>_generic` / `<Grip>_<Sim>_<Aircraft>` | Consistent names ahead of DCS and more grips | n/a
 2026-12-19 | Rhino | MSFS, X-Plane / all Rhino aircraft | Moza_MA3F | All | Configurator config recorded: all Rhino aircraft share the generic MA3F config (starting from scratch); aircraft-specific configs will be added as needed | Track Configurator configs | n/a
 2026-12-19 | Both | MSFS, X-Plane / all | Moza_MA3F | All | Grip recorded: all configured aircraft use the Moza MA3F grip; grip columns added to aircraft_map.md | Track grips per aircraft ahead of DCS | n/a
