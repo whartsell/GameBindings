@@ -96,6 +96,14 @@
   <profile>Auto User</profile>
  </models>
  <models>
+  <name>max_aileron_coeff</name>
+  <model>A2A Piper PA-24.*</model>
+  <value>1.0</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
   <name>max_elevator_coeff</name>
   <model>A2A Piper PA-24.*</model>
   <value>0.85</value>
