@@ -136,6 +136,14 @@
   <profile>Auto User</profile>
  </models>
  <models>
+  <name>runway_rumble_intensity</name>
+  <model>A2A Piper PA-24.*</model>
+  <value>0.24</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
   <name>joystick_device</name>
   <model>A320neo.*</model>
   <value>\\?\HID#VID_FFFF&amp;PID_2055&amp;MI_00#d&amp;24b64830&amp;0&amp;0000#{4d1e55b2-f16f-11cf-88cb-001111000030}</value>
