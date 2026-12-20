@@ -1,0 +1,708 @@
+<TelemFFB_v3>
+ <profileMappings>
+  <sim>MSFS</sim>
+  <cls>JetAircraft</cls>
+  <model>A320neo.*</model>
+  <active_profile>Auto User</active_profile>
+ </profileMappings>
+ <profileMappings>
+  <sim>MSFS</sim>
+  <cls>PropellerAircraft</cls>
+  <model>A2A Piper PA-24.*</model>
+  <active_profile>Auto User</active_profile>
+ </profileMappings>
+ <profileMappings>
+  <sim>MSFS</sim>
+  <cls>PropellerAircraft</cls>
+  <model>Black Square Baron 58.*</model>
+  <active_profile>Auto User</active_profile>
+ </profileMappings>
+ <profileMappings>
+  <model>Cirrus SR22T.*</model>
+  <sim>MSFS</sim>
+  <cls>PropellerAircraft</cls>
+  <active_profile>Auto User</active_profile>
+ </profileMappings>
+ <profileMappings>
+  <model>DA40-NG.*</model>
+  <sim>MSFS</sim>
+  <cls>PropellerAircraft</cls>
+  <active_profile>Auto User</active_profile>
+ </profileMappings>
+ <profileMappings>
+  <model>DA42-VI.*</model>
+  <sim>MSFS</sim>
+  <cls>PropellerAircraft</cls>
+  <active_profile>Auto User</active_profile>
+ </profileMappings>
+ <profileMappings>
+  <model>Cirrus SR-22.*</model>
+  <sim>XPLANE</sim>
+  <cls>PropellerAircraft</cls>
+  <active_profile>Auto User</active_profile>
+ </profileMappings>
+ <profileMappings>
+  <sim>XPLANE</sim>
+  <cls>TurbopropAircraft</cls>
+  <model>C90B.*</model>
+  <active_profile>User Default</active_profile>
+ </profileMappings>
+ <models>
+  <name>joystick_device</name>
+  <model>A2A Piper PA-24.*</model>
+  <value>dinput:{241127D0-A58A-11F1-8001-444553540000}</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>profile</name>
+  <model>A2A Piper PA-24.*</model>
+  <value>PropellerAircraft</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>joystick_device</name>
+  <model>A320neo.*</model>
+  <value>\\?\HID#VID_FFFF&amp;PID_2055&amp;MI_00#d&amp;24b64830&amp;0&amp;0000#{4d1e55b2-f16f-11cf-88cb-001111000030}</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>profile</name>
+  <model>A320neo.*</model>
+  <value>JetAircraft</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>trim_following</name>
+  <model>A320neo.*</model>
+  <value>true</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>aileron_expo</name>
+  <model>Black Square Baron 58.*</model>
+  <value>0.4</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>damper_force</name>
+  <model>Black Square Baron 58.*</model>
+  <value>0.24</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>elevator_droop_moment</name>
+  <model>Black Square Baron 58.*</model>
+  <value>0.18</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>elevator_expo</name>
+  <model>Black Square Baron 58.*</model>
+  <value>0.4</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>enable_damper_ovd</name>
+  <model>Black Square Baron 58.*</model>
+  <value>true</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>enable_inertia_ovd</name>
+  <model>Black Square Baron 58.*</model>
+  <value>true</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>engine_rumble_highrpm_intensity</name>
+  <model>Black Square Baron 58.*</model>
+  <value>0.0175</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>engine_rumble_lowrpm_intensity</name>
+  <model>Black Square Baron 58.*</model>
+  <value>0.0315</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>gear_buffet_intensity</name>
+  <model>Black Square Baron 58.*</model>
+  <value>0.088</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>gear_motion_intensity</name>
+  <model>Black Square Baron 58.*</model>
+  <value>0.088</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>inertia_force</name>
+  <model>Black Square Baron 58.*</model>
+  <value>0.24</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>joystick_device</name>
+  <model>Black Square Baron 58.*</model>
+  <value>dinput:{241127D0-A58A-11F1-8001-444553540000}</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>max_aileron_coeff</name>
+  <model>Black Square Baron 58.*</model>
+  <value>1.0</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>profile</name>
+  <model>Black Square Baron 58.*</model>
+  <value>PropellerAircraft</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>runway_rumble_intensity</name>
+  <model>Black Square Baron 58.*</model>
+  <value>0.56</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>profile</name>
+  <model>Cirrus SR22T.*</model>
+  <value>PropellerAircraft</value>
+  <sim>MSFS</sim>
+  <device>any</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>aileron_expo</name>
+  <model>Cirrus SR22T.*</model>
+  <value>0.5</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>damper_force</name>
+  <model>Cirrus SR22T.*</model>
+  <value>1.0</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>elevator_droop_moment</name>
+  <model>Cirrus SR22T.*</model>
+  <value>0.0</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>elevator_expo</name>
+  <model>Cirrus SR22T.*</model>
+  <value>0.5</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>elevator_prop_flow_ratio</name>
+  <model>Cirrus SR22T.*</model>
+  <value>0.0</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>elevator_spring_gain</name>
+  <model>Cirrus SR22T.*</model>
+  <value>0.6</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>enable_damper_ovd</name>
+  <model>Cirrus SR22T.*</model>
+  <value>true</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>enable_friction_ovd</name>
+  <model>Cirrus SR22T.*</model>
+  <value>true</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>enable_inertia_ovd</name>
+  <model>Cirrus SR22T.*</model>
+  <value>true</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>friction_force</name>
+  <model>Cirrus SR22T.*</model>
+  <value>0.05</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>gear_buffet_effect_enabled</name>
+  <model>Cirrus SR22T.*</model>
+  <value>false</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>gear_motion_effect_enabled</name>
+  <model>Cirrus SR22T.*</model>
+  <value>false</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>inertia_force</name>
+  <model>Cirrus SR22T.*</model>
+  <value>1.0</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>joystick_device</name>
+  <model>Cirrus SR22T.*</model>
+  <value>\\?\HID#VID_FFFF&amp;PID_2055&amp;MI_00#d&amp;24b64830&amp;0&amp;0000#{4d1e55b2-f16f-11cf-88cb-001111000030}</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>joystick_trim_follow_curve_y</name>
+  <model>Cirrus SR22T.*</model>
+  <value>{"curves": [{"points": [{"t": -0.1156, "offs": -0.1641}, {"t": -0.0556, "offs": -0.0958}, {"t": 0.0044, "offs": 0.0076}, {"t": 0.0644, "offs": 0.2217}, {"t": 0.1244, "offs": 0.4285}, {"t": 0.1844, "offs": 0.5422}, {"t": 0.2444, "offs": 0.6485}], "t0": 0.0644, "ias_kt": 95.7, "date": "2026-08-25"}, {"points": [{"t": -0.4128, "offs": -0.8375}, {"t": -0.3537, "offs": -0.7605}, {"t": -0.2946, "offs": -0.6675}, {"t": -0.2356, "offs": -0.5693}, {"t": -0.1765, "offs": -0.3784}, {"t": -0.1174, "offs": -0.1914}, {"t": -0.0584, "offs": -0.0939}, {"t": 0.0007, "offs": 0.0011}, {"t": 0.0598, "offs": 0.0793}], "t0": -0.1765, "ias_kt": 135.2, "date": "2026-08-25"}, {"points": [{"t": -0.5435, "offs": -1.0889}, {"t": -0.4888, "offs": -1.0083}, {"t": -0.4342, "offs": -0.9133}, {"t": -0.3795, "offs": -0.7831}, {"t": -0.3249, "offs": -0.6225}, {"t": -0.2703, "offs": -0.4412}, {"t": -0.2156, "offs": -0.3293}, {"t": -0.161, "offs": -0.2299}, {"t": -0.1063, "offs": -0.1519}], "t0": -0.3249, "ias_kt": 165.0, "date": "2026-08-25"}]}</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>joystick_trim_follow_stick_position</name>
+  <model>Cirrus SR22T.*</model>
+  <value>Stays Centered</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>joystick_trim_follow_use_curve_y</name>
+  <model>Cirrus SR22T.*</model>
+  <value>true</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>max_aileron_coeff</name>
+  <model>Cirrus SR22T.*</model>
+  <value>1.0</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>spring_mode</name>
+  <model>Cirrus SR22T.*</model>
+  <value>CENTER</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>profile</name>
+  <model>DA40-NG.*</model>
+  <value>PropellerAircraft</value>
+  <sim>MSFS</sim>
+  <device>any</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>custom_x_axis</name>
+  <model>DA40-NG.*</model>
+  <value>L:INPUT_AILERON</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>custom_y_axis</name>
+  <model>DA40-NG.*</model>
+  <value>L:INPUT_ELEVATOR</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>elevator_droop_moment</name>
+  <model>DA40-NG.*</model>
+  <value>0.0</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>enable_custom_x_axis</name>
+  <model>DA40-NG.*</model>
+  <value>true</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>enable_custom_y_axis</name>
+  <model>DA40-NG.*</model>
+  <value>true</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>engine_rumble_lowrpm_intensity</name>
+  <model>DA40-NG.*</model>
+  <value>0.0175</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>gear_buffet_effect_enabled</name>
+  <model>DA40-NG.*</model>
+  <value>false</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>gear_buffet_intensity</name>
+  <model>DA40-NG.*</model>
+  <value>0.0</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>gear_motion_effect_enabled</name>
+  <model>DA40-NG.*</model>
+  <value>false</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>gear_motion_intensity</name>
+  <model>DA40-NG.*</model>
+  <value>0.0</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>joystick_device</name>
+  <model>DA40-NG.*</model>
+  <value>\\?\HID#VID_FFFF&amp;PID_2055&amp;MI_00#d&amp;24b64830&amp;0&amp;0000#{4d1e55b2-f16f-11cf-88cb-001111000030}</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>joystick_trim_follow_curve_y</name>
+  <model>DA40-NG.*</model>
+  <value>{"curves": [{"points": [{"t": -0.1994, "offs": 0.0478}, {"t": -0.1394, "offs": 0.0394}, {"t": -0.0794, "offs": -0.0039}, {"t": -0.0194, "offs": -0.0009}, {"t": 0.0406, "offs": 0.0019}, {"t": 0.1006, "offs": 0.0017}, {"t": 0.1606, "offs": -0.0011}, {"t": 0.2206, "offs": -0.0094}, {"t": 0.2806, "offs": -0.0076}, {"t": 0.3406, "offs": -0.0091}, {"t": 0.4006, "offs": -0.0056}, {"t": 0.4606, "offs": -0.0053}, {"t": 0.5206, "offs": -0.0044}, {"t": 0.5806, "offs": -0.0044}, {"t": 0.6406, "offs": -0.0029}], "t0": 0.2206, "ias_kt": 72.9, "date": "2026-08-21"}, {"points": [{"t": -0.44, "offs": 0.0186}, {"t": -0.38, "offs": 0.018}, {"t": -0.32, "offs": 0.0167}, {"t": -0.26, "offs": 0.016}, {"t": -0.2, "offs": 0.0157}, {"t": -0.14, "offs": 0.0149}, {"t": -0.08, "offs": 0.0144}, {"t": -0.02, "offs": -0.0012}, {"t": 0.04, "offs": 0.0024}, {"t": 0.1, "offs": 0.004}, {"t": 0.16, "offs": 0.0045}, {"t": 0.22, "offs": 0.0069}, {"t": 0.28, "offs": 0.0079}, {"t": 0.34, "offs": 0.0094}, {"t": 0.4, "offs": 0.0106}], "t0": -0.02, "ias_kt": 86.5, "date": "2026-08-21"}, {"points": [{"t": -0.7869, "offs": 0.0002}, {"t": -0.7269, "offs": -0.0}, {"t": -0.6669, "offs": -0.0}, {"t": -0.6069, "offs": -0.0}, {"t": -0.5469, "offs": 0.0}, {"t": -0.4869, "offs": -0.0}, {"t": -0.4269, "offs": 0.0001}, {"t": -0.3669, "offs": 0.0019}, {"t": -0.3069, "offs": 0.0004}, {"t": -0.2469, "offs": 0.0005}, {"t": -0.1869, "offs": -0.0002}, {"t": -0.1269, "offs": -0.0002}, {"t": -0.0669, "offs": 0.0001}, {"t": -0.0069, "offs": -0.0}, {"t": 0.0531, "offs": 0.0001}], "t0": -0.3669, "ias_kt": 110.0, "date": "2026-08-21"}, {"points": [{"t": -0.8817, "offs": 0.001}, {"t": -0.8217, "offs": 0.001}, {"t": -0.7617, "offs": 0.0007}, {"t": -0.7017, "offs": 0.0003}, {"t": -0.6417, "offs": 0.0003}, {"t": -0.5817, "offs": 0.0009}, {"t": -0.5217, "offs": 0.0006}, {"t": -0.4617, "offs": -0.007}, {"t": -0.4017, "offs": -0.0035}, {"t": -0.3417, "offs": -0.0036}, {"t": -0.2817, "offs": -0.0025}, {"t": -0.2217, "offs": -0.0021}, {"t": -0.1617, "offs": -0.0015}, {"t": -0.1017, "offs": -0.001}, {"t": -0.0417, "offs": -0.0004}], "t0": -0.4617, "ias_kt": 125.8, "date": "2026-08-21"}]}</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>joystick_trim_follow_stick_position</name>
+  <model>DA40-NG.*</model>
+  <value>Follows Trim</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>joystick_trim_follow_use_curve_y</name>
+  <model>DA40-NG.*</model>
+  <value>true</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>raw_x_axis_scale</name>
+  <model>DA40-NG.*</model>
+  <value>1</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>raw_y_axis_scale</name>
+  <model>DA40-NG.*</model>
+  <value>1</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>profile</name>
+  <model>DA42-VI.*</model>
+  <value>PropellerAircraft</value>
+  <sim>MSFS</sim>
+  <device>any</device>
+  <profile>Auto User</profile>
+  <notes>mine</notes>
+ </models>
+ <models>
+  <name>joystick_device</name>
+  <model>DA42-VI.*</model>
+  <value>\\?\HID#VID_FFFF&amp;PID_2055&amp;MI_00#d&amp;24b64830&amp;0&amp;0000#{4d1e55b2-f16f-11cf-88cb-001111000030}</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>type</name>
+  <model>C90B.*</model>
+  <value>TurbopropAircraft</value>
+  <sim>XPLANE</sim>
+  <device>any</device>
+  <profile>User Default</profile>
+ </models>
+ <models>
+  <name>damper_force</name>
+  <model>C90B.*</model>
+  <value>0.3</value>
+  <sim>XPLANE</sim>
+  <device>joystick</device>
+  <profile>User Default</profile>
+ </models>
+ <models>
+  <name>elevator_droop_moment</name>
+  <model>C90B.*</model>
+  <value>0.25</value>
+  <sim>XPLANE</sim>
+  <device>joystick</device>
+  <profile>User Default</profile>
+ </models>
+ <models>
+  <name>enable_damper_ovd</name>
+  <model>C90B.*</model>
+  <value>true</value>
+  <sim>XPLANE</sim>
+  <device>joystick</device>
+  <profile>User Default</profile>
+ </models>
+ <models>
+  <name>enable_inertia_ovd</name>
+  <model>C90B.*</model>
+  <value>true</value>
+  <sim>XPLANE</sim>
+  <device>joystick</device>
+  <profile>User Default</profile>
+ </models>
+ <models>
+  <name>engine_jet_rumble_enabled</name>
+  <model>C90B.*</model>
+  <value>false</value>
+  <sim>XPLANE</sim>
+  <device>joystick</device>
+  <profile>User Default</profile>
+ </models>
+ <models>
+  <name>engine_rumble_highrpm</name>
+  <model>C90B.*</model>
+  <value>2200</value>
+  <sim>XPLANE</sim>
+  <device>joystick</device>
+  <profile>User Default</profile>
+ </models>
+ <models>
+  <name>engine_rumble_highrpm_intensity</name>
+  <model>C90B.*</model>
+  <value>0.0175</value>
+  <sim>XPLANE</sim>
+  <device>joystick</device>
+  <profile>User Default</profile>
+ </models>
+ <models>
+  <name>engine_rumble_lowrpm_intensity</name>
+  <model>C90B.*</model>
+  <value>0.028</value>
+  <sim>XPLANE</sim>
+  <device>joystick</device>
+  <profile>User Default</profile>
+ </models>
+ <models>
+  <name>flaps_motion_intensity</name>
+  <model>C90B.*</model>
+  <value>0.084</value>
+  <sim>XPLANE</sim>
+  <device>joystick</device>
+  <profile>User Default</profile>
+ </models>
+ <models>
+  <name>inertia_force</name>
+  <model>C90B.*</model>
+  <value>0.25</value>
+  <sim>XPLANE</sim>
+  <device>joystick</device>
+  <profile>User Default</profile>
+ </models>
+ <models>
+  <name>jet_engine_rumble_freq</name>
+  <model>C90B.*</model>
+  <value>35</value>
+  <sim>XPLANE</sim>
+  <device>joystick</device>
+  <unit>hz</unit>
+  <profile>User Default</profile>
+ </models>
+ <models>
+  <name>joystick_device</name>
+  <model>C90B.*</model>
+  <value>dinput:{241127D0-A58A-11F1-8001-444553540000}</value>
+  <sim>XPLANE</sim>
+  <device>joystick</device>
+  <profile>User Default</profile>
+ </models>
+ <models>
+  <name>max_aileron_coeff</name>
+  <model>C90B.*</model>
+  <value>1.0</value>
+  <sim>XPLANE</sim>
+  <device>joystick</device>
+  <profile>User Default</profile>
+ </models>
+ <models>
+  <name>profile</name>
+  <model>Cirrus SR-22.*</model>
+  <value>PropellerAircraft</value>
+  <sim>XPLANE</sim>
+  <device>any</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>aileron_spring_gain</name>
+  <model>Cirrus SR-22.*</model>
+  <value>0.4</value>
+  <sim>XPLANE</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>elevator_droop_moment</name>
+  <model>Cirrus SR-22.*</model>
+  <value>0.0</value>
+  <sim>XPLANE</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>elevator_spring_gain</name>
+  <model>Cirrus SR-22.*</model>
+  <value>0.4</value>
+  <sim>XPLANE</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>engine_prop_rumble_enabled</name>
+  <model>Cirrus SR-22.*</model>
+  <value>false</value>
+  <sim>XPLANE</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>gear_buffet_effect_enabled</name>
+  <model>Cirrus SR-22.*</model>
+  <value>false</value>
+  <sim>XPLANE</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>gear_motion_effect_enabled</name>
+  <model>Cirrus SR-22.*</model>
+  <value>false</value>
+  <sim>XPLANE</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>joystick_device</name>
+  <model>Cirrus SR-22.*</model>
+  <value>\\?\HID#VID_FFFF&amp;PID_2055&amp;MI_00#d&amp;24b64830&amp;0&amp;0000#{4d1e55b2-f16f-11cf-88cb-001111000030}</value>
+  <sim>XPLANE</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>spring_mode</name>
+  <model>Cirrus SR-22.*</model>
+  <value>CENTER</value>
+  <sim>XPLANE</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+</TelemFFB_v3>
