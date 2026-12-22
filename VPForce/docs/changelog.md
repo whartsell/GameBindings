@@ -7,6 +7,7 @@ Newest entries at the top. One entry per change or tuning session.
 `YYYY-MM-DD | Device | Sim / Aircraft | Grip | Profile | Setting: old -> new | Why | How it felt`
 
 ## Entries
+2026-12-22 | Rhino | MSFS / DA40NG | Moza_MA3F | Auto User | vpconf: none -> Moza_MA3F_generic.vpconf | Load the generic MA3F device config when the DA40 loads | 
 2026-12-20 | Moza | MSFS / PA24 | Moza_MA3F | Auto User | runway_rumble_intensity: default (22%) -> 0.24 (GUI 6%) | Lighter single than the Baron (0.56, GUI 14%); settled by feel in the GUI |
 2026-12-20 | Moza | MSFS / PA24, Baron58 | Moza_MA3F | Auto User | Docs: aircraft_map.md PA24 row updated with engine rumble values, GUI percentages added to Baron rumble values, GUI to XML mapping note added | Keep the knowledge base consistent with the XML | n/a
 2026-12-20 | Moza | MSFS / PA24 | Moza_MA3F | Auto User | engine_rumble_lowrpm_intensity: default -> 0.056 (GUI 16%), engine_rumble_highrpm_intensity: default -> 0.0315 (GUI 9%) | Engine rumble pass for the Comanche's single flat-six; settled by feel in the GUI (about 1.8x the Baron's values) | Feels good

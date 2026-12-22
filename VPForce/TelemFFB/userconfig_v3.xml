@@ -584,6 +584,14 @@
   <profile>Auto User</profile>
  </models>
  <models>
+  <name>vpconf</name>
+  <model>DA40-NG.*</model>
+  <value>C:/Users/will/Documents/Sandbox/GameBindings/VPForce/Configurator/Moza_MA3F/Moza_MA3F_generic.vpconf</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
   <name>profile</name>
   <model>DA42-VI.*</model>
   <value>PropellerAircraft</value>
