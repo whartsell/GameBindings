@@ -7,6 +7,7 @@ Newest entries at the top. One entry per change or tuning session.
 `YYYY-MM-DD | Device | Sim / Aircraft | Grip | Profile | Setting: old -> new | Why | How it felt`
 
 ## Entries
+2026-12-22 | n/a | n/a | n/a | n/a | Docs: open item added for Virpil configs | Look into naming and documentation later | n/a
 2026-12-22 | Rhino | n/a | RS_F16SGRH | n/a | Configurator config: none -> RS_F16SGRH_generic.vpconf (vs MA3F generic: master_gain 60 -> 80, axis_force_comp_y 100 -> 115) | Add RealSimulator F16SGRH grip |
 2026-12-22 | Rhino | MSFS / DA40NG | Moza_MA3F | Auto User | vpconf: none -> Moza_MA3F_generic.vpconf | Load the generic MA3F device config when the DA40 loads | 
 2026-12-20 | Moza | MSFS / PA24 | Moza_MA3F | Auto User | runway_rumble_intensity: default (22%) -> 0.24 (GUI 6%) | Lighter single than the Baron (0.56, GUI 14%); settled by feel in the GUI |
@@ -23,7 +24,7 @@ Newest entries at the top. One entry per change or tuning session.
 2026-12-19 | n/a | DCS | n/a | n/a | DCS listed as not configured; six planned modules recorded in aircraft_map.md | Planning | n/a
 
 ## Open items
-
+- Virpil configs: `Virpil_VFX/Virpil_VFX_F-14.vpconf` and `Virpil_Alpha/Virpil_Alpha.vpconf` don't follow naming_conventions.md, and neither grip is listed there or in device_registry.md. Decide whether to keep, rename, and document them.
 - DCS: not set up in TelemFFB. Setup order suggestion: F/A-18C first, then F-16C, F-14B, F-4E, A-10C II, JA 37 Viggen. Decide device, grip, and Configurator config per module before writing any force values.
 - DA40-NG (Rhino): trim-follow curves look nearly flat (most `offs` values around 0.00x, even at 110 and 125.8 kt). Possibly recorded without stick movement. Recalibrate and compare with the SR22T curves.
 - A2A PA-24 (Moza): damper/inertia, droop, max elevator/aileron coefficients, engine rumble, and runway rumble tuned (2026-12-19/20). Remaining: gear and flap effects, expo, trim-follow calibration. Test at low force first.
