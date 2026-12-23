@@ -20,6 +20,7 @@ Use these exact tokens in file names, commit messages, and changelog entries.
 | Device | `Moza` | Moza AY-210 via TelemFFB DirectLink |
 | Device | `Rhino` | VPforce Rhino |
 | Grip | `Moza_MA3F` | Moza MA3F grip (display name "Moza MA3F") |
+| Grip | `RS_F16SGRH` | RealSimulator (RS) F16SGRH grip (display name "RealSimulator F16SGRH") |
 
 New grips: `<Maker>_<Model>`, e.g. `Maker_Model`. Add each to this table and to device_registry.md.
 

@@ -25,7 +25,7 @@ Reference only. Do not invent or alter IDs. If an ID changes, list every affecte
 - Moza MA3F (token `Moza_MA3F`): currently used on every configured MSFS and X-Plane aircraft.
 - More grips are expected when DCS is configured. Per-aircraft grip assignments live in aircraft_map.md.
 - FFB Configurator configs are organized per grip in `VPForce/Configurator/<GripToken>/` (Rhino only). See naming_conventions.md.
-
+- RealSimulator F16SGRH (token `RS_F16SGRH`): generic Configurator config created. Not yet assigned to any aircraft.
 ## Sims
 - MSFS 2024: `MSFS` in the XML
 - X-Plane 12: `XPLANE` in the XML
