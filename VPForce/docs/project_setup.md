@@ -22,7 +22,7 @@ VPForce/
 
 1. **Prepare the repo**
    - Create `VPForce/docs/` and put the docs files in it.
-   - Create `VPForce/Configurator/MA3F/` and name the Rhino export `MA3F.<ext>`.
+   - Create `VPForce/Configurator/MA3F/` and save the Rhino export there, named per `naming_conventions.md` (currently `MA3F_X15YF17A22.vpconf`).
    - Keep the live TelemFFB XML under `VPForce/TelemFFB/` with one stable file name. Git tracks versions; don't use `_v2` style copies.
    - Commit and push to the branch you'll sync.
 2. **Create the project** in Claude (for example "FFB Configs").
@@ -36,7 +36,7 @@ VPForce/
      - `docs/` (you can leave out `project_instructions.md`, since it's pasted in)
    - Skip logs, backups, and old exports. Everything selected counts toward the context limit.
 5. **Verify with test questions** in a new project chat:
-   - "Which device and Configurator config does the SR22T use?" Expected: Rhino, `MA3F`.
+   - "Which device and Configurator config does the SR22T use?" Expected: Rhino, `MA3F_X15YF17A22`.
    - "What's the Baron's damper_force?" Expected: 0.24, on the Moza.
    - "Set up DCS settings for the F-14B." Expected: Claude says DCS isn't set up and asks for device and grip instead of inventing settings.
 
@@ -54,7 +54,7 @@ VPForce/
 6. In the project, click "Sync now".
 
 ## When an aircraft needs its own Configurator config
-1. Save it as `<Grip>_<Sim>_<Aircraft>[_<X><Y>].<ext>` in `Configurator/<Grip>/`.
+1. Save it as `<Grip>[_<Sim>]_<Aircraft>[_<X><Y>].<ext>` in `Configurator/<Grip>/`.
 2. In `aircraft_map.md`, change that aircraft's Configurator config from the generic config to the new file name.
 3. Add a changelog entry, commit, and sync.
 - A change to a generic config affects every aircraft that uses it. Test more than one before committing.

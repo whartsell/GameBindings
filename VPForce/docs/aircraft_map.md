@@ -7,19 +7,19 @@ Sims in use: MSFS 2024, X-Plane 12, DCS (DCS not yet configured).
 ## MSFS (MSFS 2024)
 
 | Aircraft (regex) | Token | Class | Profile | Device | Grip | Configurator config | Limiter | Customized settings |
-|---|---|---|---|---|---|---|---|
-| A320neo.* | A320neo | JetAircraft | Auto User | Rhino | MA3F | MA3F | None | `trim_following` = true. No force tuning. |
+|---|---|---|---|---|---|---|---|---|
+| A320neo.* | A320neo | JetAircraft | Auto User | Rhino | MA3F | MA3F_X15YF17A22 | X15YF17A22 | `trim_following` = true. No force tuning. |
 | A2A Piper PA-24.* | PA24 | PropellerAircraft | Auto User | Moza | MA3F | n/a (Moza base) | n/a |  damper_force 0.2, inertia_force 0.2 (damper/inertia overrides on), elevator_droop_moment 0.1, max_elevator_coeff 0.85, max_aileron_coeff 1.0, engine_rumble_lowrpm_intensity 0.056 (GUI 16%), engine_rumble_highrpm_intensity 0.0315 (GUI 9%), runway_rumble_intensity 0.24 (GUI 6%) |
 | Black Square Baron 58.* | Baron58 | PropellerAircraft | Auto User | Moza | MA3F | n/a (Moza base) | n/a | aileron_expo 0.4, elevator_expo 0.4, damper_force 0.24, inertia_force 0.24 (damper/inertia overrides on), elevator_droop_moment 0.18, engine_rumble_highrpm_intensity 0.0175 (GUI 5%), engine_rumble_lowrpm_intensity 0.0315 (GUI 9%), gear_buffet_intensity 0.088, gear_motion_intensity 0.088, runway_rumble_intensity 0.56 (GUI 14%), max_aileron_coeff 1.0 |
-| Cirrus SR22T.* | SR22T | PropellerAircraft | Auto User | Rhino | MA3F | MA3F | None | aileron_expo 0.5, elevator_expo 0.5, damper_force 1.0, inertia_force 1.0, friction_force 0.05 (damper/inertia/friction overrides on), elevator_spring_gain 0.6, elevator_droop_moment 0.0, elevator_prop_flow_ratio 0.0, spring_mode CENTER, gear buffet and motion effects off, max_aileron_coeff 1.0, trim follow: use curve Y = true, stick position "Stays Centered" (curve recorded 2026-08-25, 3 speeds) |
-| DA40-NG.* | DA40NG | PropellerAircraft | Auto User | Rhino | MA3F | MA3F | X15YF17A22 | custom X axis `L:INPUT_AILERON` and custom Y axis `L:INPUT_ELEVATOR` (both enabled), raw_x/y_axis_scale 1, elevator_droop_moment 0.0, engine_rumble_lowrpm_intensity 0.0175, gear buffet and motion effects off (intensity 0.0), trim follow: use curve Y = true, stick position "Follows Trim" (curve recorded 2026-08-21, 4 speeds), vpconf = MA3F.vpconf |
-| DA42-VI.* | DA42VI | PropellerAircraft | Auto User | Rhino | MA3F | MA3F | Class only. Note: "mine". |
+| Cirrus SR22T.* | SR22T | PropellerAircraft | Auto User | Rhino | MA3F | MA3F_X15YF17A22 | X15YF17A22 | aileron_expo 0.5, elevator_expo 0.5, damper_force 1.0, inertia_force 1.0, friction_force 0.05 (damper/inertia/friction overrides on), elevator_spring_gain 0.6, elevator_droop_moment 0.0, elevator_prop_flow_ratio 0.0, spring_mode CENTER, gear buffet and motion effects off, max_aileron_coeff 1.0, trim follow: use curve Y = true, stick position "Stays Centered" (curve recorded 2026-08-25, 3 speeds) |
+| DA40-NG.* | DA40NG | PropellerAircraft | Auto User | Rhino | MA3F | MA3F_X15YF17A22 | X15YF17A22 | custom X axis `L:INPUT_AILERON` and custom Y axis `L:INPUT_ELEVATOR` (both enabled), raw_x/y_axis_scale 1, elevator_droop_moment 0.0, engine_rumble_lowrpm_intensity 0.0175, gear buffet and motion effects off (intensity 0.0), trim follow: use curve Y = true, stick position "Follows Trim" (curve recorded 2026-08-21, 4 speeds), vpconf = MA3F_X15YF17A22.vpconf |
+| DA42-VI.* | DA42VI | PropellerAircraft | Auto User | Rhino | MA3F | MA3F_X15YF17A22 | X15YF17A22 | vpconf - MA3F_X15YF17A22.vpconf. Note: "mine". |
 
 ## X-Plane (X-Plane 12)
 
 | Aircraft (regex) | Token | Class | Profile | Device | Grip | Configurator config | Limiter | Customized settings |
-|---|---|---|---|---|---|---|---|
-| Cirrus SR-22.* | SR22 | PropellerAircraft | Auto User | Rhino | MA3F | MA3F | None | aileron_spring_gain 0.4, elevator_spring_gain 0.4, elevator_droop_moment 0.0, spring_mode CENTER, prop rumble off, gear buffet and motion effects off |
+|---|---|---|---|---|---|---|---|---|
+| Cirrus SR-22.* | SR22 | PropellerAircraft | Auto User | Rhino | MA3F | MA3F_X15YF17A22 | X15YF17A22 | aileron_spring_gain 0.4, elevator_spring_gain 0.4, elevator_droop_moment 0.0, spring_mode CENTER, prop rumble off, gear buffet and motion effects off |
 | C90B.* | C90B | TurbopropAircraft | User Default | Moza | MA3F | n/a (Moza base) | n/a | damper_force 0.3, inertia_force 0.25 (damper/inertia overrides on), elevator_droop_moment 0.25, engine_rumble_highrpm 2200, highrpm intensity 0.0175, lowrpm intensity 0.028, flaps_motion_intensity 0.084, engine_jet_rumble_enabled false (jet_engine_rumble_freq 35 hz is inactive), max_aileron_coeff 1.0 |
 
 ## DCS (NOT YET CONFIGURED in TelemFFB)
@@ -48,7 +48,7 @@ Planning notes (guidance only):
 ## Grips
 - Rule: each aircraft uses exactly one grip. The grip is an attribute of the aircraft entry.
 - Currently every configured MSFS and X-Plane aircraft uses the Moza MA3F grip.
-- Configurator config (Rhino only): the grip's generic config unless an aircraft-specific config exists. All Rhino aircraft currently share `MA3F`.
+- Configurator config (Rhino only): the grip's generic config unless an aircraft-specific config exists. All Rhino aircraft currently share `MA3F_X15YF17A22`.
 - A change to a generic config affects every aircraft that uses it.
 - When an aircraft's grip is replaced: update the Grip and Configurator columns, add a changelog entry, and treat that aircraft's TelemFFB values as unverified until re-tested.
 

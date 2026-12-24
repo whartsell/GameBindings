@@ -23,6 +23,7 @@ Use these exact tokens in file names, commit messages, and changelog entries.
 | Grip | `RSF16` | RealSimulator (RS) F16SGRH grip (display name "RealSimulator F16SGRH") |
 | Grip | `VFX` | Virpil VFX grip (display name "Virpil VFX") |
 | Grip | `Alpha` | Virpil Alpha grip (display name "Virpil Alpha") |
+
 New grips: a short, unique token using letters and digits only. Add each to this table and to device_registry.md.
 
 ### Aircraft tokens
@@ -59,7 +60,7 @@ Location: `VPForce/Configurator/<GripToken>/`
 - `<ext>` is whatever FFB Configurator exports. Don't change it.
 - An aircraft uses its grip's generic config unless a specific one exists. Record the config name in aircraft_map.md.
 - A change to a generic config affects every aircraft using it. Say so in the commit message.
-- 
+
 ## TelemFFB
 - Live user config XML: keep one stable file name. Don't rename it or add version suffixes. Git tracks versions.
 - Profile names `Auto User` and `User Default` are referenced by mapping blocks in the XML. Don't rename a profile without updating every block that references it (ask Claude for the list).
@@ -71,7 +72,7 @@ Location: `VPForce/Configurator/<GripToken>/`
 VPForce/
   TelemFFB/        # live user config XML, optional defaults/ reference copy
   Configurator/
-    Moza_MA3F/     # one folder per grip
+    MA3F/     # one folder per grip
   docs/            # device_registry.md, aircraft_map.md, changelog.md,
                    # naming_conventions.md, project_instructions.md, project_setup.md
 ```
@@ -85,6 +86,6 @@ Branch: `main` (the project syncs one branch; keep it the one you tune on).
 `<Device>/<Sim>/<Aircraft>: <setting old -> new>`
 - Rhino/MSFS/SR22T: elevator_spring_gain 0.6 -> 0.5
 - Moza/XPLANE/C90B: damper_force 0.3 -> 0.25
-- Rhino/Configurator/Moza_MA3F_generic: <change> (affects all Rhino aircraft)
-- Rhino/Configurator/Moza_MA3F_MSFS_A320neo: new aircraft-specific config
+- Rhino/Configurator/MA3F_X15YF17A22: <change> (affects all Rhino aircraft)
+- Rhino/Configurator/MA3F_A320neo_X15YF17A22: new aircraft-specific config
 - docs: <what changed>

@@ -22,9 +22,9 @@ Reference only. Do not invent or alter IDs. If an ID changes, list every affecte
 - Configured in: FFB Configurator (device-level settings, configs per grip and limiter plate) and TelemFFB (per-aircraft profiles)
 
 ## Grips
-- Moza MA3F (token `MA3F`): currently used on every configured MSFS and X-Plane aircraft.
-- RealSimulator F16SGRH (token `RSF16`): generic config created. Not yet assigned to any aircraft.
-- Virpil VFX (token `VFX`): F-14B config exists, no generic config. Not yet assigned.
+- Moza MA3F (token `MA3F`): currently used on every configured MSFS and X-Plane aircraft. Plated config exists (`MA3F_X15YF17A22`), no unplated config.
+- RealSimulator F16SGRH (token `RSF16`): plated config exists (`RSF16_X15YF17A22`), no unplated config. Not yet assigned to any aircraft.
+- Virpil VFX (token `VFX`): generic config exists (`VFX`). Not yet assigned.
 - Virpil Alpha (token `Alpha`): generic config exists. Not yet assigned.
 - More grips are expected when DCS is configured. Per-aircraft assignments live in aircraft_map.md.
 - FFB Configurator configs are organized per grip in `VPForce/Configurator/<GripToken>/` (Rhino only). See naming_conventions.md.
@@ -34,7 +34,7 @@ No plate = full ±22°. Plates are printed from VPforce's parametric model. Labe
 
 | Token | Roll L / R | Pitch F / A | Used by configs |
 |---|---|---|---|
-| (none recorded yet) | | | |
+| X15YF17A22 | 15 / 15 | 17 / 22 | MA3F_X15YF17A22, RSF16_X15YF17A22 |
 
 ## Sims
 - MSFS 2024: `MSFS` in the XML

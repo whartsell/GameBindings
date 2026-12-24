@@ -7,7 +7,9 @@ Newest entries at the top. One entry per change or tuning session.
 `YYYY-MM-DD | Device | Sim / Aircraft | Grip | Profile | Setting: old -> new | Why | How it felt`
 
 ## Entries
-2026-12-24 | Rhino | All | MA3F, RSF16, VFX, Alpha | All | Config and grip names: Moza_MA3F_generic -> MA3F, RS_F16SGRH_generic -> RSF16, Virpil_VFX_F-14 -> VFX_F14B, Virpil_Alpha -> Alpha; limiter plate suffix added | Shorter names and plate tracking | 
+2026-12-24 | Rhino | MSFS, X-Plane / all Rhino aircraft | MA3F | All | Configurator config: MA3F -> MA3F_X15YF17A22 (DA40NG and DA42VI vpconf point to it) | Limiter plate X15YF17A22 in use | 
+2026-12-24 | Rhino | n/a | RSF16 | n/a | Configurator config: RSF16 -> RSF16_X15YF17A22, master_gain: 80 -> 95, axis_force_comp_y: 115 -> 130 | Plated config |
+2026-12-24 | Rhino | All | MA3F, RSF16, VFX, Alpha | All | Config and grip names: Moza_MA3F_generic -> MA3F, RS_F16SGRH_generic -> RSF16, Virpil_VFX_F-14 -> VFX, Virpil_Alpha -> Alpha; limiter plate suffix added | Shorter names and plate tracking | 
 2026-12-22 | n/a | n/a | n/a | n/a | Docs: open item added for Virpil configs | Look into naming and documentation later | n/a
 2026-12-22 | Rhino | n/a | RS_F16SGRH | n/a | Configurator config: none -> RS_F16SGRH_generic.vpconf (vs MA3F generic: master_gain 60 -> 80, axis_force_comp_y 100 -> 115) | Add RealSimulator F16SGRH grip |
 2026-12-22 | Rhino | MSFS / DA40NG | Moza_MA3F | Auto User | vpconf: none -> Moza_MA3F_generic.vpconf | Load the generic MA3F device config when the DA40 loads | 
@@ -25,7 +27,7 @@ Newest entries at the top. One entry per change or tuning session.
 2026-12-19 | n/a | DCS | n/a | n/a | DCS listed as not configured; six planned modules recorded in aircraft_map.md | Planning | n/a
 
 ## Open items
-
+- Rhino plated configs (MA3F_X15YF17A22, RSF16_X15YF17A22): saved X angle range is about the same as in the unplated configs. Verify calibration with the plate installed.
 - DCS: not set up in TelemFFB. Setup order suggestion: F/A-18C first, then F-16C, F-14B, F-4E, A-10C II, JA 37 Viggen. Decide device, grip, and Configurator config per module before writing any force values.
 - DA40-NG (Rhino): trim-follow curves look nearly flat (most `offs` values around 0.00x, even at 110 and 125.8 kt). Possibly recorded without stick movement. Recalibrate and compare with the SR22T curves.
 - A2A PA-24 (Moza): damper/inertia, droop, max elevator/aileron coefficients, engine rumble, and runway rumble tuned (2026-12-19/20). Remaining: gear and flap effects, expo, trim-follow calibration. Test at low force first.
