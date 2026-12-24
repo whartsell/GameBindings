@@ -7,6 +7,8 @@ Newest entries at the top. One entry per change or tuning session.
 `YYYY-MM-DD | Device | Sim / Aircraft | Grip | Profile | Setting: old -> new | Why | How it felt`
 
 ## Entries
+Changelog: 2026-12-24 | Rhino | n/a | n/a | n/a | Docs: aircraft_map.md sims line, A10CII status formatting and DA42VI vpconf note cleaned up | Keep the knowledge base consistent | n/a
+2026-12-24 | Rhino | DCS / A10CII | RSF16 | n/a | Configurator config: TBD -> RSF16_X15YF17A22 (no value changes) | Baseline for A-10C II without TelemFFB | Feels good |
 2026-12-24 | Rhino | MSFS, X-Plane / all Rhino aircraft | MA3F | All | Configurator config: MA3F -> MA3F_X15YF17A22 (DA40NG and DA42VI vpconf point to it) | Limiter plate X15YF17A22 in use | 
 2026-12-24 | Rhino | n/a | RSF16 | n/a | Configurator config: RSF16 -> RSF16_X15YF17A22, master_gain: 80 -> 95, axis_force_comp_y: 115 -> 130 | Plated config |
 2026-12-24 | Rhino | All | MA3F, RSF16, VFX, Alpha | All | Config and grip names: Moza_MA3F_generic -> MA3F, RS_F16SGRH_generic -> RSF16, Virpil_VFX_F-14 -> VFX, Virpil_Alpha -> Alpha; limiter plate suffix added | Shorter names and plate tracking | 

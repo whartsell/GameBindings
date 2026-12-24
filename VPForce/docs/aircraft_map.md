@@ -2,7 +2,7 @@
 
 Baseline: `userconfig_v3.xml` (2026-12-19). Device IDs are in `device_registry.md`. Tokens and naming are in `naming_conventions.md`.
 Profiles in use: `Auto User` and `User Default`.
-Sims in use: MSFS 2024, X-Plane 12, DCS (DCS not yet configured).
+Sims in use: MSFS 2024, X-Plane 12, DCS (Configurator only; not yet set up in TelemFFB).
 
 ## MSFS (MSFS 2024)
 
@@ -13,7 +13,7 @@ Sims in use: MSFS 2024, X-Plane 12, DCS (DCS not yet configured).
 | Black Square Baron 58.* | Baron58 | PropellerAircraft | Auto User | Moza | MA3F | n/a (Moza base) | n/a | aileron_expo 0.4, elevator_expo 0.4, damper_force 0.24, inertia_force 0.24 (damper/inertia overrides on), elevator_droop_moment 0.18, engine_rumble_highrpm_intensity 0.0175 (GUI 5%), engine_rumble_lowrpm_intensity 0.0315 (GUI 9%), gear_buffet_intensity 0.088, gear_motion_intensity 0.088, runway_rumble_intensity 0.56 (GUI 14%), max_aileron_coeff 1.0 |
 | Cirrus SR22T.* | SR22T | PropellerAircraft | Auto User | Rhino | MA3F | MA3F_X15YF17A22 | X15YF17A22 | aileron_expo 0.5, elevator_expo 0.5, damper_force 1.0, inertia_force 1.0, friction_force 0.05 (damper/inertia/friction overrides on), elevator_spring_gain 0.6, elevator_droop_moment 0.0, elevator_prop_flow_ratio 0.0, spring_mode CENTER, gear buffet and motion effects off, max_aileron_coeff 1.0, trim follow: use curve Y = true, stick position "Stays Centered" (curve recorded 2026-08-25, 3 speeds) |
 | DA40-NG.* | DA40NG | PropellerAircraft | Auto User | Rhino | MA3F | MA3F_X15YF17A22 | X15YF17A22 | custom X axis `L:INPUT_AILERON` and custom Y axis `L:INPUT_ELEVATOR` (both enabled), raw_x/y_axis_scale 1, elevator_droop_moment 0.0, engine_rumble_lowrpm_intensity 0.0175, gear buffet and motion effects off (intensity 0.0), trim follow: use curve Y = true, stick position "Follows Trim" (curve recorded 2026-08-21, 4 speeds), vpconf = MA3F_X15YF17A22.vpconf |
-| DA42-VI.* | DA42VI | PropellerAircraft | Auto User | Rhino | MA3F | MA3F_X15YF17A22 | X15YF17A22 | vpconf - MA3F_X15YF17A22.vpconf. Note: "mine". |
+| DA42-VI.* | DA42VI | PropellerAircraft | Auto User | Rhino | MA3F | MA3F_X15YF17A22 | X15YF17A22 | vpconf = MA3F_X15YF17A22.vpconf. Note: "mine". |
 
 ## X-Plane (X-Plane 12)
 
@@ -32,7 +32,7 @@ No DCS entries exist yet. Do not invent sim names, model regexes, or parameters.
 | F-16C | F16C | TBD | TBD | TBD | Not configured |
 | F-14B | F14B | TBD | TBD | TBD | Not configured |
 | F-4E | F4E | TBD | TBD | TBD | Not configured |
-| A-10C II | A10CII | TBD | TBD | TBD | Not configured |
+| A-10C II | A10CII | Rhino | RSF16 | RSF16_X15YF17A22 | Configurator only (no TelemFFB); initial tuning done and flight tested |
 | JA 37 Viggen | JA37 | TBD | TBD | TBD | Not configured |
 
 DCS modules are expected to use a variety of grips. Record each module's grip and Configurator config here when it is set up.
@@ -47,8 +47,8 @@ Planning notes (guidance only):
 
 ## Grips
 - Rule: each aircraft uses exactly one grip. The grip is an attribute of the aircraft entry.
-- Currently every configured MSFS and X-Plane aircraft uses the Moza MA3F grip.
-- Configurator config (Rhino only): the grip's generic config unless an aircraft-specific config exists. All Rhino aircraft currently share `MA3F_X15YF17A22`.
+- Currently every configured MSFS and X-Plane aircraft uses the Moza MA3F grip. DCS A-10C II uses RSF16.
+- Configurator config (Rhino only): the grip's generic config unless an aircraft-specific config exists. All MSFS and X-Plane Rhino aircraft currently share `MA3F_X15YF17A22`; DCS A-10C II uses `RSF16_X15YF17A22`.
 - A change to a generic config affects every aircraft that uses it.
 - When an aircraft's grip is replaced: update the Grip and Configurator columns, add a changelog entry, and treat that aircraft's TelemFFB values as unverified until re-tested.
 
