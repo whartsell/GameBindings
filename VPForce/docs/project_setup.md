@@ -13,7 +13,7 @@ Reference for creating and maintaining the Claude project that manages Moza AY-2
 VPForce/
   TelemFFB/        # live user config XML (stable file name), optional defaults/ copy
   Configurator/
-    Moza_MA3F/     # one folder per grip
+    MA3F/     # one folder per grip
   docs/            # device_registry.md, aircraft_map.md, changelog.md,
                    # naming_conventions.md, project_instructions.md, project_setup.md
 ```
@@ -22,7 +22,7 @@ VPForce/
 
 1. **Prepare the repo**
    - Create `VPForce/docs/` and put the docs files in it.
-   - Create `VPForce/Configurator/Moza_MA3F/` and name the Rhino export `Moza_MA3F_generic.<ext>`.
+   - Create `VPForce/Configurator/MA3F/` and name the Rhino export `MA3F.<ext>`.
    - Keep the live TelemFFB XML under `VPForce/TelemFFB/` with one stable file name. Git tracks versions; don't use `_v2` style copies.
    - Commit and push to the branch you'll sync.
 2. **Create the project** in Claude (for example "FFB Configs").
@@ -36,7 +36,7 @@ VPForce/
      - `docs/` (you can leave out `project_instructions.md`, since it's pasted in)
    - Skip logs, backups, and old exports. Everything selected counts toward the context limit.
 5. **Verify with test questions** in a new project chat:
-   - "Which device and Configurator config does the SR22T use?" Expected: Rhino, `Moza_MA3F_generic`.
+   - "Which device and Configurator config does the SR22T use?" Expected: Rhino, `MA3F`.
    - "What's the Baron's damper_force?" Expected: 0.24, on the Moza.
    - "Set up DCS settings for the F-14B." Expected: Claude says DCS isn't set up and asks for device and grip instead of inventing settings.
 
@@ -54,13 +54,13 @@ VPForce/
 6. In the project, click "Sync now".
 
 ## When an aircraft needs its own Configurator config
-1. Save it as `<Grip>_<Sim>_<Aircraft>.<ext>` in `Configurator/<Grip>/`.
+1. Save it as `<Grip>_<Sim>_<Aircraft>[_<X><Y>].<ext>` in `Configurator/<Grip>/`.
 2. In `aircraft_map.md`, change that aircraft's Configurator config from the generic config to the new file name.
 3. Add a changelog entry, commit, and sync.
 - A change to a generic config affects every aircraft that uses it. Test more than one before committing.
 
 ## Adding a new grip
-1. Create `Configurator/<GripToken>/` with a `<GripToken>_generic.<ext>` file. Add the token to `naming_conventions.md` and the grip to `device_registry.md`.
+1. Create `Configurator/<GripToken>/` with a `<GripToken>.<ext>` file. Add the token to `naming_conventions.md` and the grip to `device_registry.md`.
 2. Update the Grip and Configurator columns in `aircraft_map.md` for the aircraft that use it.
 3. Commit and click "Sync now". Then ask Claude whether it can see the new folder's files. If not, use the "Configure files" icon to add the folder.
 - Retire unused grips by moving their folders out of the synced path (e.g. `VPForce/archive/`).

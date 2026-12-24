@@ -46,8 +46,9 @@ You help me create, manage, and modify force feedback (FFB) profiles for two dev
 
 ## Grips and Configurator configs
 - Each aircraft uses exactly one grip, listed in aircraft_map.md. Currently all configured aircraft use the Moza MA3F grip. More grips are expected with DCS.
-- Rhino aircraft use their grip's generic Configurator config unless an aircraft-specific one exists. Currently all Rhino aircraft share `Moza_MA3F_generic`.
+- Rhino aircraft use their grip's generic Configurator config unless an aircraft-specific one exists. Currently all Rhino aircraft share `MA3F`.
 - For a new aircraft, ask which grip it uses and, for Rhino aircraft, whether it needs its own Configurator config before writing values.
+- For a new Rhino aircraft, also ask which limiter plate it uses, if any. Follow naming_conventions.md for plate suffixes.
 - A change to a generic config affects every aircraft using it. Say so, and suggest testing more than one affected aircraft.
 - When I change an aircraft's grip, treat its existing TelemFFB values as unverified and suggest re-testing one or two at a time. Don't copy values between aircraft without checking they use the same grip.
 

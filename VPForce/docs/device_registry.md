@@ -19,13 +19,23 @@ Reference only. Do not invent or alter IDs. If an ID changes, list every affecte
 - ID (as TelemFFB displays it):
   `\\?\HID#VID_FFFF&PID_2055&MI_00#d&24b64830&0&0000#{4d1e55b2-f16f-11cf-88cb-001111000030}`
 - In the XML file, `&` is escaped as `&amp;` (e.g. `VID_FFFF&amp;PID_2055`). Keep that escaping when writing blocks.
-- Configured in: FFB Configurator (device-level settings, one config per grip) and TelemFFB (per-aircraft profiles)
+- Configured in: FFB Configurator (device-level settings, configs per grip and limiter plate) and TelemFFB (per-aircraft profiles)
 
 ## Grips
-- Moza MA3F (token `Moza_MA3F`): currently used on every configured MSFS and X-Plane aircraft.
-- More grips are expected when DCS is configured. Per-aircraft grip assignments live in aircraft_map.md.
+- Moza MA3F (token `MA3F`): currently used on every configured MSFS and X-Plane aircraft.
+- RealSimulator F16SGRH (token `RSF16`): generic config created. Not yet assigned to any aircraft.
+- Virpil VFX (token `VFX`): F-14B config exists, no generic config. Not yet assigned.
+- Virpil Alpha (token `Alpha`): generic config exists. Not yet assigned.
+- More grips are expected when DCS is configured. Per-aircraft assignments live in aircraft_map.md.
 - FFB Configurator configs are organized per grip in `VPForce/Configurator/<GripToken>/` (Rhino only). See naming_conventions.md.
-- RealSimulator F16SGRH (token `RS_F16SGRH`): generic Configurator config created. Not yet assigned to any aircraft.
+
+## Limiter plates (Rhino only)
+No plate = full ±22°. Plates are printed from VPforce's parametric model. Label each with its token.
+
+| Token | Roll L / R | Pitch F / A | Used by configs |
+|---|---|---|---|
+| (none recorded yet) | | | |
+
 ## Sims
 - MSFS 2024: `MSFS` in the XML
 - X-Plane 12: `XPLANE` in the XML

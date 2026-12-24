@@ -586,7 +586,7 @@
  <models>
   <name>vpconf</name>
   <model>DA40-NG.*</model>
-  <value>C:/Users/will/Documents/Sandbox/GameBindings/VPForce/Configurator/Moza_MA3F/Moza_MA3F_generic.vpconf</value>
+  <value>C:/Users/will/Documents/Sandbox/GameBindings/VPForce/Configurator/MA3F/MA3F_X15YF17A22.vpconf</value>
   <sim>MSFS</sim>
   <device>joystick</device>
   <profile>Auto User</profile>
@@ -604,6 +604,14 @@
   <name>joystick_device</name>
   <model>DA42-VI.*</model>
   <value>\\?\HID#VID_FFFF&amp;PID_2055&amp;MI_00#d&amp;24b64830&amp;0&amp;0000#{4d1e55b2-f16f-11cf-88cb-001111000030}</value>
+  <sim>MSFS</sim>
+  <device>joystick</device>
+  <profile>Auto User</profile>
+ </models>
+ <models>
+  <name>vpconf</name>
+  <model>DA42-VI.*</model>
+  <value>C:/Users/will/Documents/Sandbox/GameBindings/VPForce/Configurator/MA3F/MA3F_X15YF17A22.vpconf</value>
   <sim>MSFS</sim>
   <device>joystick</device>
   <profile>Auto User</profile>

@@ -19,10 +19,11 @@ Use these exact tokens in file names, commit messages, and changelog entries.
 | Sim | `DCS` | DCS (use the exact sim value TelemFFB writes once DCS is set up) |
 | Device | `Moza` | Moza AY-210 via TelemFFB DirectLink |
 | Device | `Rhino` | VPforce Rhino |
-| Grip | `Moza_MA3F` | Moza MA3F grip (display name "Moza MA3F") |
-| Grip | `RS_F16SGRH` | RealSimulator (RS) F16SGRH grip (display name "RealSimulator F16SGRH") |
-
-New grips: `<Maker>_<Model>`, e.g. `Maker_Model`. Add each to this table and to device_registry.md.
+| Grip | `MA3F` | Moza MA3F grip (display name "Moza MA3F") |
+| Grip | `RSF16` | RealSimulator (RS) F16SGRH grip (display name "RealSimulator F16SGRH") |
+| Grip | `VFX` | Virpil VFX grip (display name "Virpil VFX") |
+| Grip | `Alpha` | Virpil Alpha grip (display name "Virpil Alpha") |
+New grips: a short, unique token using letters and digits only. Add each to this table and to device_registry.md.
 
 ### Aircraft tokens
 Letters and digits only. Drop spaces and hyphens. Keep the aircraft's customary designation.
@@ -48,14 +49,17 @@ Letters and digits only. Drop spaces and hyphens. Keep the aircraft's customary 
 
 Location: `VPForce/Configurator/<GripToken>/`
 
-- Generic config for a grip: `<GripToken>_generic.<ext>`
-  - Example: `Moza_MA3F_generic.<ext>`
-- Aircraft-specific config: `<GripToken>_<Sim>_<Aircraft>.<ext>`
-  - Example: `Moza_MA3F_MSFS_A320neo.<ext>`
+- Config name and file name: `<Grip>[_<Sim>][_<Aircraft>][_<X><Y>]`
+- No aircraft = the grip's generic config. No plate suffix = no limiter plate (±22°).
+- Add the sim only if an aircraft needs different configs in two sims.
+- X (roll): `X18` (±18°) or `XL15R19` (left 15°, right 19°)
+- Y (pitch): `Y15` (±15°) or `YF10A19` (forward 10°, aft 19°)
+- A plated config always lists both X and Y.
+- One config uses one plate; a plate may be shared by several configs.
 - `<ext>` is whatever FFB Configurator exports. Don't change it.
-- Rule: an aircraft uses its grip's generic config unless a specific one exists. Record the config name in aircraft_map.md.
+- An aircraft uses its grip's generic config unless a specific one exists. Record the config name in aircraft_map.md.
 - A change to a generic config affects every aircraft using it. Say so in the commit message.
-
+- 
 ## TelemFFB
 - Live user config XML: keep one stable file name. Don't rename it or add version suffixes. Git tracks versions.
 - Profile names `Auto User` and `User Default` are referenced by mapping blocks in the XML. Don't rename a profile without updating every block that references it (ask Claude for the list).
