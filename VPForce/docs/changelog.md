@@ -7,6 +7,7 @@ Newest entries at the top. One entry per change or tuning session.
 `YYYY-MM-DD | Device | Sim / Aircraft | Grip | Profile | Setting: old -> new | Why | How it felt`
 
 ## Entries
+2026-12-24 | Rhino | n/a | RSF16 | n/a | Docs: device_registry.md RSF16 assignment: not assigned -> DCS A-10C II | Keep the registry consistent with aircraft_map.md | n/a
 2026-12-24 | Rhino | n/a | n/a | n/a | Docs: aircraft_map.md sims line, A10CII status formatting and DA42VI vpconf note cleaned up | Keep the knowledge base consistent | n/a
 Changelog: 2026-12-24 | Rhino | n/a | n/a | n/a | Docs: aircraft_map.md sims line, A10CII status formatting and DA42VI vpconf note cleaned up | Keep the knowledge base consistent | n/a
 2026-12-24 | Rhino | DCS / A10CII | RSF16 | n/a | Configurator config: TBD -> RSF16_X15YF17A22 (no value changes) | Baseline for A-10C II without TelemFFB | Feels good |

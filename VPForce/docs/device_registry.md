@@ -23,7 +23,7 @@ Reference only. Do not invent or alter IDs. If an ID changes, list every affecte
 
 ## Grips
 - Moza MA3F (token `MA3F`): currently used on every configured MSFS and X-Plane aircraft. Plated config exists (`MA3F_X15YF17A22`), no unplated config.
-- RealSimulator F16SGRH (token `RSF16`): plated config exists (`RSF16_X15YF17A22`), no unplated config. Not yet assigned to any aircraft.
+- RealSimulator F16SGRH (token `RSF16`): plated config exists (`RSF16_X15YF17A22`), no unplated config. Assigned to DCS A-10C II.
 - Virpil VFX (token `VFX`): generic config exists (`VFX`). Not yet assigned.
 - Virpil Alpha (token `Alpha`): generic config exists. Not yet assigned.
 - More grips are expected when DCS is configured. Per-aircraft assignments live in aircraft_map.md.
