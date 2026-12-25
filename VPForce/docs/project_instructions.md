@@ -45,7 +45,7 @@ You help me create, manage, and modify force feedback (FFB) profiles for two dev
 - For any new Moza aircraft, or any change that raises force on the Moza, recommend testing at reduced force first and increasing in steps.
 
 ## Grips and Configurator configs
-- Each aircraft uses exactly one grip, listed in aircraft_map.md. Currently all configured aircraft use the Moza MA3F grip. More grips are expected with DCS.
+- Each aircraft uses exactly one grip, listed in aircraft_map.md. MSFS and X-Plane aircraft use the Moza MA3F grip and Rhino ones share MA3F_X15YF17A22. DCS A-10C II uses RSF16 and RSF16_X15YF17A22.
 - Rhino aircraft use their grip's generic Configurator config unless an aircraft-specific one exists. Currently all Rhino aircraft share `MA3F_X15YF17A22`.
 - For a new aircraft, ask which grip it uses and, for Rhino aircraft, whether it needs its own Configurator config before writing values.
 - For a new Rhino aircraft, also ask which limiter plate it uses, if any. Follow naming_conventions.md for plate suffixes.
