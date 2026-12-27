@@ -4,7 +4,7 @@ Follow these every time a file, folder, config, profile, or commit is created. I
 
 ## General
 - No spaces in file or folder names. Use underscores between parts of a name.
-- Docs: lowercase snake_case (`aircraft_map.md`).
+- Docs: lowercase snake_case (`aircraft_map.md`). Exception: `CLAUDE.md`, the name Claude Code looks for.
 - Dates: `YYYY-MM-DD`.
 - Git is the version history. Don't make `_v2`, `_final`, or `_new` copies of files; commit instead. If a snapshot outside git is ever needed, add a date suffix: `name_2026-12-19.ext`.
 
@@ -70,14 +70,18 @@ Location: `VPForce/Configurator/<GripToken>/`
 
 ```
 VPForce/
+  CLAUDE.md        # Claude Code instructions
   TelemFFB/        # live user config XML, optional defaults/ reference copy
   Configurator/
     MA3F/     # one folder per grip
   docs/            # device_registry.md, aircraft_map.md, changelog.md,
-                   # naming_conventions.md, project_instructions.md, project_setup.md
+                   # ffb_rules.md, naming_conventions.md, project_instructions.md,
+                   # project_setup.md
 ```
 
-Branch: `main` (the project syncs one branch; keep it the one you tune on).
+Branches:
+- `dev`: all work happens here (tuning, configs, docs). Commit here, never directly to `main`.
+- `main`: tested setups only. Merge `dev` into it once a setup flies well. This is the branch claude.ai syncs.
 
 ## Changelog entries
 `YYYY-MM-DD | Device | Sim / Aircraft | Grip | Profile | Setting: old -> new | Why | How it felt`
