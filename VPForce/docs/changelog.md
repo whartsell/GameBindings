@@ -7,6 +7,9 @@ Newest entries at the top. One entry per change or tuning session.
 `YYYY-MM-DD | Device | Sim / Aircraft | Grip | Profile | Setting: old -> new | Why | How it felt`
 
 ## Entries
+2026-12-27 | Rhino | DCS / MB339 | WarBRD | n/a | Configurator config: none -> WarBRD_MB339 (plate X15YF17A22; same values as WarBRD_X15YF17A22) | Starting point for MB-339 tuning without TelemFFB | Not flown yet
+2026-12-27 | Rhino | n/a | WarBRD | n/a | Configurator config: none -> WarBRD_X15YF17A22 (vs RSF16_X15YF17A22: grip_type 3 -> 5, global_damper_gain 35 -> 15, spring curves 5-point -> linear) | Add Virpil WarBRD grip, plated generic config | Good hands-off balance
+2026-12-27 | Rhino | n/a | WarBRD | n/a | Docs: WarBRD and MB339 tokens added, naming rule added for config names over 19 characters | Register the new grip and aircraft; Configurator cut off the full MB339 name | n/a
 2026-12-27 | Both | n/a | MA3F, RSF16 | n/a | Docs: Moza pitch force unit: 210 Nm -> 210 N, MA3F_X15YF17A22 scope: all Rhino aircraft -> all MSFS and X-Plane Rhino aircraft | Match the Moza spec and aircraft_map.md | n/a
 2026-12-27 | n/a | n/a | n/a | n/a | Docs: shared rules moved from project_instructions.md to ffb_rules.md, CLAUDE.md added, branches: main only -> dev for work and main for tested setups | Use the same rules in claude.ai and Claude Code; keep untested setups out of the claude.ai sync | n/a
 2026-12-24 | Rhino | n/a | MA3F, RSF16 | n/a | Docs: plated config calibration open item removed | Calibration checked with limiter plate installed | n/a

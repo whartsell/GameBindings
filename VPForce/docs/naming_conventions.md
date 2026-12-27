@@ -23,6 +23,7 @@ Use these exact tokens in file names, commit messages, and changelog entries.
 | Grip | `RSF16` | RealSimulator (RS) F16SGRH grip (display name "RealSimulator F16SGRH") |
 | Grip | `VFX` | Virpil VFX grip (display name "Virpil VFX") |
 | Grip | `Alpha` | Virpil Alpha grip (display name "Virpil Alpha") |
+| Grip | `WarBRD` | Virpil WarBRD grip (display name "Virpil WarBRD") |
 
 New grips: a short, unique token using letters and digits only. Add each to this table and to device_registry.md.
 
@@ -45,17 +46,19 @@ Letters and digits only. Drop spaces and hyphens. Keep the aircraft's customary 
 | `F4E` | F-4E | DCS (planned) |
 | `A10CII` | A-10C II | DCS (planned) |
 | `JA37` | JA 37 Viggen | DCS (planned) |
+| `MB339` | MB-339 | DCS (planned) |
 
 ## FFB Configurator configs (Rhino only)
 
 Location: `VPForce/Configurator/<GripToken>/`
 
 - Config name and file name: `<Grip>[_<Sim>][_<Aircraft>][_<X><Y>]`
-- No aircraft = the grip's generic config. No plate suffix = no limiter plate (±22°).
+- No aircraft = the grip's generic config. No plate suffix = no limiter plate (±22°), except for shortened names (see below).
 - Add the sim only if an aircraft needs different configs in two sims.
 - X (roll): `X18` (±18°) or `XL15R19` (left 15°, right 19°)
 - Y (pitch): `Y15` (±15°) or `YF10A19` (forward 10°, aft 19°)
 - A plated config always lists both X and Y.
+- FFB Configurator appears to cut config names off at 19 characters. If the full name is longer, leave the plate suffix off an aircraft-specific config (`WarBRD_MB339`) and record the plate in aircraft_map.md and device_registry.md.
 - One config uses one plate; a plate may be shared by several configs.
 - `<ext>` is whatever FFB Configurator exports. Don't change it.
 - An aircraft uses its grip's generic config unless a specific one exists. Record the config name in aircraft_map.md.
@@ -91,5 +94,5 @@ Branches:
 - Rhino/MSFS/SR22T: elevator_spring_gain 0.6 -> 0.5
 - Moza/XPLANE/C90B: damper_force 0.3 -> 0.25
 - Rhino/Configurator/MA3F_X15YF17A22: <change> (affects all MSFS and X-Plane Rhino aircraft)
-- Rhino/Configurator/MA3F_A320neo_X15YF17A22: new aircraft-specific config
+- Rhino/Configurator/MA3F_A320neo: new aircraft-specific config
 - docs: <what changed>

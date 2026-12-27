@@ -34,6 +34,7 @@ No DCS entries exist yet. Do not invent sim names, model regexes, or parameters.
 | F-4E | F4E | TBD | TBD | TBD | Not configured |
 | A-10C II | A10CII | Rhino | RSF16 | RSF16_X15YF17A22 | Configurator only (no TelemFFB); initial tuning done and flight tested |
 | JA 37 Viggen | JA37 | TBD | TBD | TBD | Not configured |
+| MB-339 | MB339 | Rhino | WarBRD | WarBRD_MB339 (plate X15YF17A22) | Configurator only (no TelemFFB); config exported, not flight tested or tuned yet |
 
 DCS modules are expected to use a variety of grips. Record each module's grip and Configurator config here when it is set up.
 
@@ -47,8 +48,8 @@ Planning notes (guidance only):
 
 ## Grips
 - Rule: each aircraft uses exactly one grip. The grip is an attribute of the aircraft entry.
-- Currently every configured MSFS and X-Plane aircraft uses the Moza MA3F grip. DCS A-10C II uses RSF16.
-- Configurator config (Rhino only): the grip's generic config unless an aircraft-specific config exists. All MSFS and X-Plane Rhino aircraft currently share `MA3F_X15YF17A22`; DCS A-10C II uses `RSF16_X15YF17A22`.
+- Currently every configured MSFS and X-Plane aircraft uses the Moza MA3F grip. DCS A-10C II uses RSF16. DCS MB-339 is assigned WarBRD.
+- Configurator config (Rhino only): the grip's generic config unless an aircraft-specific config exists. All MSFS and X-Plane Rhino aircraft currently share `MA3F_X15YF17A22`; DCS A-10C II uses `RSF16_X15YF17A22`. DCS MB-339 uses the aircraft-specific `WarBRD_MB339` (plate X15YF17A22).
 - A change to a generic config affects every aircraft that uses it.
 - When an aircraft's grip is replaced: update the Grip and Configurator columns, add a changelog entry, and treat that aircraft's TelemFFB values as unverified until re-tested.
 
