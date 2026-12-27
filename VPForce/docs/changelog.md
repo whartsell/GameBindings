@@ -7,6 +7,7 @@ Newest entries at the top. One entry per change or tuning session.
 `YYYY-MM-DD | Device | Sim / Aircraft | Grip | Profile | Setting: old -> new | Why | How it felt`
 
 ## Entries
+2026-12-27 | Rhino | DCS / MB339 | WarBRD | n/a | WarBRD_MB339 spring_mapping: linear [-126, 0, 126] / [-127, 0, 127] -> 5-point [-127, -4, 0, 4, 127] / [-115, -16, 0, 16, 115] | MB-339 tuning | Flies very well
 2026-12-27 | Rhino | DCS / MB339 | WarBRD | n/a | Configurator config: none -> WarBRD_MB339 (plate X15YF17A22; same values as WarBRD_X15YF17A22) | Starting point for MB-339 tuning without TelemFFB | Not flown yet
 2026-12-27 | Rhino | n/a | WarBRD | n/a | Configurator config: none -> WarBRD_X15YF17A22 (vs RSF16_X15YF17A22: grip_type 3 -> 5, global_damper_gain 35 -> 15, spring curves 5-point -> linear) | Add Virpil WarBRD grip, plated generic config | Good hands-off balance
 2026-12-27 | Rhino | n/a | WarBRD | n/a | Docs: WarBRD and MB339 tokens added, naming rule added for config names over 19 characters | Register the new grip and aircraft; Configurator cut off the full MB339 name | n/a
