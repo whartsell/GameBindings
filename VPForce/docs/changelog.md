@@ -7,6 +7,7 @@ Newest entries at the top. One entry per change or tuning session.
 `YYYY-MM-DD | Device | Sim / Aircraft | Grip | Profile | Setting: old -> new | Why | How it felt`
 
 ## Entries
+2026-12-27 | Both | n/a | MA3F, RSF16 | n/a | Docs: Moza pitch force unit: 210 Nm -> 210 N, MA3F_X15YF17A22 scope: all Rhino aircraft -> all MSFS and X-Plane Rhino aircraft | Match the Moza spec and aircraft_map.md | n/a
 2026-12-27 | n/a | n/a | n/a | n/a | Docs: shared rules moved from project_instructions.md to ffb_rules.md, CLAUDE.md added, branches: main only -> dev for work and main for tested setups | Use the same rules in claude.ai and Claude Code; keep untested setups out of the claude.ai sync | n/a
 2026-12-24 | Rhino | n/a | MA3F, RSF16 | n/a | Docs: plated config calibration open item removed | Calibration checked with limiter plate installed | n/a
 2026-12-24 | Rhino | n/a | RSF16 | n/a | Docs: duplicate changelog line removed, project_instructions.md grip notes updated for DCS A-10C II | Keep the knowledge base consistent | n/a

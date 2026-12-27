@@ -7,7 +7,7 @@ Reference only. Do not invent or alter IDs. If an ID changes, list every affecte
 
 ### Moza AY-210 (via TelemFFB DirectLink plugin)
 - TelemFFB treats it as a Rhino-style device
-- Force scale: ~210 Nm pitch, ~9 Nm roll
+- Force scale: ~210 N pitch (push/pull force), ~9 Nm roll
 - Config ID format: `dinput:{GUID}`
 - ID: `dinput:{241127D0-A58A-11F1-8001-444553540000}`
 - Configured in: TelemFFB only (profiles)

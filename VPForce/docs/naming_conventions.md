@@ -90,6 +90,6 @@ Branches:
 `<Device>/<Sim>/<Aircraft>: <setting old -> new>`
 - Rhino/MSFS/SR22T: elevator_spring_gain 0.6 -> 0.5
 - Moza/XPLANE/C90B: damper_force 0.3 -> 0.25
-- Rhino/Configurator/MA3F_X15YF17A22: <change> (affects all Rhino aircraft)
+- Rhino/Configurator/MA3F_X15YF17A22: <change> (affects all MSFS and X-Plane Rhino aircraft)
 - Rhino/Configurator/MA3F_A320neo_X15YF17A22: new aircraft-specific config
 - docs: <what changed>
