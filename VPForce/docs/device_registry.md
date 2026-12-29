@@ -26,7 +26,7 @@ Reference only. Do not invent or alter IDs. If an ID changes, list every affecte
 - RealSimulator F16SGRH (token `RSF16`): plated config exists (`RSF16_X15YF17A22`), no unplated config. Assigned to DCS A-10C II.
 - Virpil VFX (token `VFX`): generic config exists (`VFX`). Not yet assigned.
 - Virpil Alpha (token `Alpha`): generic config exists. Not yet assigned.
-- Virpil WarBRD (token `WarBRD`): plated generic config exists (`WarBRD_X15YF17A22`), plus aircraft-specific config `WarBRD_MB339` (same plate). No unplated config. Assigned to DCS MB-339.
+- Virpil WarBRD (token `WarBRD`): plated generic config exists (`WarBRD_X15YF17A22`), plus aircraft-specific configs `WarBRD_MB339` and `WarBRD_F5E3` (same plate). No unplated config. Assigned to DCS MB-339 and F-5E-3.
 - More grips are expected when DCS is configured. Per-aircraft assignments live in aircraft_map.md.
 - FFB Configurator configs are organized per grip in `VPForce/Configurator/<GripToken>/` (Rhino only). See naming_conventions.md.
 
@@ -35,7 +35,7 @@ No plate = full ±22°. Plates are printed from VPforce's parametric model. Labe
 
 | Token | Roll L / R | Pitch F / A | Used by configs |
 |---|---|---|---|
-| X15YF17A22 | 15 / 15 | 17 / 22 | MA3F_X15YF17A22, RSF16_X15YF17A22, WarBRD_X15YF17A22, WarBRD_MB339 |
+| X15YF17A22 | 15 / 15 | 17 / 22 | MA3F_X15YF17A22, RSF16_X15YF17A22, WarBRD_X15YF17A22, WarBRD_MB339, WarBRD_F5E3 |
 
 ## Sims
 - MSFS 2024: `MSFS` in the XML
@@ -56,7 +56,7 @@ No plate = full ±22°. Plates are printed from VPforce's parametric model. Labe
 | Rhino | Cirrus SR-22.* | XPLANE |
 | (undecided) | DCS modules | DCS (not configured) |
 
-A-10C II and MB-339 currently use the Rhino through Configurator only.
+A-10C II, MB-339 and F-5E-3 currently use the Rhino through Configurator only.
 Every aircraft must have its own `joystick_device` block in the XML:
 
 ```xml

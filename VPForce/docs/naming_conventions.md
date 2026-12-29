@@ -47,6 +47,7 @@ Letters and digits only. Drop spaces and hyphens. Keep the aircraft's customary 
 | `A10CII` | A-10C II | DCS (planned) |
 | `JA37` | JA 37 Viggen | DCS (planned) |
 | `MB339` | MB-339 | DCS (planned) |
+| `F5E3` | F-5E-3 | DCS (planned) |
 
 ## FFB Configurator configs (Rhino only)
 

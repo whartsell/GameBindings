@@ -7,6 +7,7 @@ Newest entries at the top. One entry per change or tuning session.
 `YYYY-MM-DD | Device | Sim / Aircraft | Grip | Profile | Setting: old -> new | Why | How it felt`
 
 ## Entries
+2026-12-28 | Rhino | DCS / F5E3 | WarBRD | n/a | Configurator config: none -> WarBRD_F5E3 (plate X15YF17A22; same values as WarBRD_X15YF17A22) | Starting point for F-5E-3 tuning without TelemFFB | Not flown yet
 2026-12-27 | Rhino | n/a | WarBRD | n/a | Docs: ffb_rules.md grip and Configurator notes updated for DCS MB-339 | Keep the shared rules consistent with aircraft_map.md | n/a
 2026-12-27 | Rhino | DCS / MB339 | WarBRD | n/a | WarBRD_MB339 spring_mapping: linear [-126, 0, 126] / [-127, 0, 127] -> 5-point [-127, -4, 0, 4, 127] / [-115, -16, 0, 16, 115] | MB-339 tuning | Flies very well
 2026-12-27 | Rhino | DCS / MB339 | WarBRD | n/a | Configurator config: none -> WarBRD_MB339 (plate X15YF17A22; same values as WarBRD_X15YF17A22) | Starting point for MB-339 tuning without TelemFFB | Not flown yet
@@ -41,6 +42,7 @@ Newest entries at the top. One entry per change or tuning session.
 ## Open items
 
 - DCS: not set up in TelemFFB. Setup order suggestion: F/A-18C first, then F-16C, F-14B, F-4E, A-10C II, JA 37 Viggen. Decide device, grip, and Configurator config per module before writing any force values.
+- F-5E-3 (DCS, Rhino): starting on limiter plate X15YF17A22, but a different plate is likely. Decide after the first flights, then update WarBRD_F5E3, aircraft_map.md and device_registry.md.
 - DA40-NG (Rhino): trim-follow curves look nearly flat (most `offs` values around 0.00x, even at 110 and 125.8 kt). Possibly recorded without stick movement. Recalibrate and compare with the SR22T curves.
 - A2A PA-24 (Moza): damper/inertia, droop, max elevator/aileron coefficients, engine rumble, and runway rumble tuned (2026-12-19/20). Remaining: gear and flap effects, expo, trim-follow calibration. Test at low force first.
 - Baron 58 (Moza): runway_rumble_intensity 0.56 (GUI 14%) is below the 22% default but looked high next to its other effects. Check feel, especially on roll (9 Nm).
