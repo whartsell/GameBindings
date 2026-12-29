@@ -26,7 +26,7 @@ Reference only. Do not invent or alter IDs. If an ID changes, list every affecte
 - RealSimulator F16SGRH (token `RSF16`): plated config exists (`RSF16_X15YF17A22`), no unplated config. Assigned to DCS A-10C II.
 - Virpil VFX (token `VFX`): generic config exists (`VFX`). Not yet assigned.
 - Virpil Alpha (token `Alpha`): generic config exists. Not yet assigned.
-- Virpil WarBRD (token `WarBRD`): plated generic config exists (`WarBRD_X15YF17A22`), plus aircraft-specific configs `WarBRD_MB339` and `WarBRD_F5E3` (same plate). No unplated config. Assigned to DCS MB-339 and F-5E-3.
+- Virpil WarBRD (token `WarBRD`): plated generic config exists (`WarBRD_X15YF17A22`), plus aircraft-specific configs `WarBRD_MB339` and `WarBRD_F5E3` (same plate, shown in the file names). No unplated config. Assigned to DCS MB-339 and F-5E-3.
 - More grips are expected when DCS is configured. Per-aircraft assignments live in aircraft_map.md.
 - FFB Configurator configs are organized per grip in `VPForce/Configurator/<GripToken>/` (Rhino only). See naming_conventions.md.
 

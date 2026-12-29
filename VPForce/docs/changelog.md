@@ -7,6 +7,7 @@ Newest entries at the top. One entry per change or tuning session.
 `YYYY-MM-DD | Device | Sim / Aircraft | Grip | Profile | Setting: old -> new | Why | How it felt`
 
 ## Entries
+2026-12-28 | Rhino | DCS / MB339, F5E3 | WarBRD | n/a | Configurator file names: WarBRD_MB339.vpconf -> WarBRD_MB339_X15YF17A22.vpconf, WarBRD_F5E3.vpconf -> WarBRD_F5E3_X15YF17A22.vpconf (config names and values unchanged); naming rule updated | Show the plate when picking a config file | n/a
 2026-12-28 | Rhino | DCS / F5E3 | WarBRD | n/a | WarBRD_F5E3 spring_mapping: linear -> [-127, -4, 0, 4, 127] / [-115, -12, 0, 12, 115], spring_mapping_y: linear -> [-127, -4, 0, 4, 127] / [-127, -16, 0, 16, 127], x_angle: 1147/3291 -> 1139/3324, y_angle: 229/2955 -> 222/2964, t50_axis_cal: 0/1024 -> 2303/2303; plate X15YF17A22 kept | F-5E-3 tuning; recalibrated after trying other plates | Pitch and roll feel great
 2026-12-28 | Rhino | DCS / F5E3 | WarBRD | n/a | Configurator config: none -> WarBRD_F5E3 (plate X15YF17A22; same values as WarBRD_X15YF17A22) | Starting point for F-5E-3 tuning without TelemFFB | Not flown yet
 2026-12-27 | Rhino | n/a | WarBRD | n/a | Docs: ffb_rules.md grip and Configurator notes updated for DCS MB-339 | Keep the shared rules consistent with aircraft_map.md | n/a
