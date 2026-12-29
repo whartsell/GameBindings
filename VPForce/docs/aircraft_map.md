@@ -35,7 +35,7 @@ No DCS entries exist yet. Do not invent sim names, model regexes, or parameters.
 | A-10C II | A10CII | Rhino | RSF16 | RSF16_X15YF17A22 | Configurator only (no TelemFFB); initial tuning done and flight tested |
 | JA 37 Viggen | JA37 | TBD | TBD | TBD | Not configured |
 | MB-339 | MB339 | Rhino | WarBRD | WarBRD_MB339 (plate X15YF17A22) | Configurator only (no TelemFFB); initial tuning done and flight tested |
-| F-5E-3 | F5E3 | Rhino | WarBRD | WarBRD_F5E3 (plate X15YF17A22) | Configurator only (no TelemFFB); config exported, not flight tested or tuned yet, plate likely to change |
+| F-5E-3 | F5E3 | Rhino | WarBRD | WarBRD_F5E3 (plate X15YF17A22) | Configurator only (no TelemFFB); initial tuning done and flight tested |
 
 DCS modules are expected to use a variety of grips. Record each module's grip and Configurator config here when it is set up.
 

@@ -199,22 +199,22 @@
     "spring_lpf_hz": 50,
     "spring_mapping": {
       "data": [
-        [-126, 0, 126],
-        [-127, 0, 127]
+        [-127, -4, 0, 4, 127],
+        [-115, -12, 0, 12, 115]
       ],
       "enable": 1
     },
     "spring_mapping_y": {
       "data": [
-        [-127, 0, 127],
-        [-127, 0, 127]
+        [-127, -4, 0, 4, 127],
+        [-127, -16, 0, 16, 127]
       ],
       "enable": 1
     },
     "spring_prop_damper_gain": 2048,
     "swap_xy": 0,
-    "t50_axis_cal_max": 1024,
-    "t50_axis_cal_min": 0,
+    "t50_axis_cal_max": 2303,
+    "t50_axis_cal_min": 2303,
     "trim_btn_dn": 0,
     "trim_btn_left": 0,
     "trim_btn_release": 0,
@@ -236,16 +236,16 @@
     "vfx_twist_axis_cal_min": 0,
     "warbrd_twist_axis_cal_max": 255,
     "warbrd_twist_axis_cal_min": 0,
-    "x_angle_max": 3291,
-    "x_angle_min": 1147,
+    "x_angle_max": 3324,
+    "x_angle_min": 1139,
     "x_disable": 0,
     "x_input_invert": 0,
-    "y_angle_max": 2955,
-    "y_angle_min": 229,
+    "y_angle_max": 2964,
+    "y_angle_min": 222,
     "y_disable": 0,
     "y_input_invert": 1
   },
-  "export_date": "2026.12.28 16:20:32",
+  "export_date": "2026.12.28 21:37:54",
   "firmware_ver": "v1.0.18-5",
   "serial_number": "4B50574E0F00004B20004800",
   "software_ver": "v1.0.18"
