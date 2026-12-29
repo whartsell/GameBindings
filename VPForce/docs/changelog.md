@@ -7,6 +7,7 @@ Newest entries at the top. One entry per change or tuning session.
 `YYYY-MM-DD | Device | Sim / Aircraft | Grip | Profile | Setting: old -> new | Why | How it felt`
 
 ## Entries
+2026-12-28 | n/a | n/a | n/a | n/a | Docs: consistency pass on naming_conventions.md, device_registry.md, aircraft_map.md, project_setup.md and changelog.md; Moza_MA3F_Airbus.vpconf and MSFS_SR22T.xml moved to VPForce/archive/ | Keep the docs consistent with the configs; keep old files out of the claude.ai sync | n/a
 2026-12-28 | Rhino | DCS / MB339, F5E3 | WarBRD | n/a | Configurator file names: WarBRD_MB339.vpconf -> WarBRD_MB339_X15YF17A22.vpconf, WarBRD_F5E3.vpconf -> WarBRD_F5E3_X15YF17A22.vpconf (config names and values unchanged); naming rule updated | Show the plate when picking a config file | n/a
 2026-12-28 | Rhino | DCS / F5E3 | WarBRD | n/a | WarBRD_F5E3 spring_mapping: linear -> [-127, -4, 0, 4, 127] / [-115, -12, 0, 12, 115], spring_mapping_y: linear -> [-127, -4, 0, 4, 127] / [-127, -16, 0, 16, 127], x_angle: 1147/3291 -> 1139/3324, y_angle: 229/2955 -> 222/2964, t50_axis_cal: 0/1024 -> 2303/2303; plate X15YF17A22 kept | F-5E-3 tuning; recalibrated after trying other plates | Pitch and roll feel great
 2026-12-28 | Rhino | DCS / F5E3 | WarBRD | n/a | Configurator config: none -> WarBRD_F5E3 (plate X15YF17A22; same values as WarBRD_X15YF17A22) | Starting point for F-5E-3 tuning without TelemFFB | Not flown yet
@@ -21,7 +22,7 @@ Newest entries at the top. One entry per change or tuning session.
 2026-12-24 | Rhino | n/a | RSF16 | n/a | Docs: duplicate changelog line removed, project_instructions.md grip notes updated for DCS A-10C II | Keep the knowledge base consistent | n/a
 2026-12-24 | Rhino | n/a | RSF16 | n/a | Docs: device_registry.md RSF16 assignment: not assigned -> DCS A-10C II | Keep the registry consistent with aircraft_map.md | n/a
 2026-12-24 | Rhino | n/a | n/a | n/a | Docs: aircraft_map.md sims line, A10CII status formatting and DA42VI vpconf note cleaned up | Keep the knowledge base consistent | n/a
-2026-12-24 | Rhino | DCS / A10CII | RSF16 | n/a | Configurator config: TBD -> RSF16_X15YF17A22 (no value changes) | Baseline for A-10C II without TelemFFB | Feels good |
+2026-12-24 | Rhino | DCS / A10CII | RSF16 | n/a | Configurator config: TBD -> RSF16_X15YF17A22 (no value changes) | Baseline for A-10C II without TelemFFB | Feels good
 2026-12-24 | Rhino | MSFS, X-Plane / all Rhino aircraft | MA3F | All | Configurator config: MA3F -> MA3F_X15YF17A22 (DA40NG and DA42VI vpconf point to it) | Limiter plate X15YF17A22 in use | 
 2026-12-24 | Rhino | n/a | RSF16 | n/a | Configurator config: RSF16 -> RSF16_X15YF17A22, master_gain: 80 -> 95, axis_force_comp_y: 115 -> 130 | Plated config |
 2026-12-24 | Rhino | All | MA3F, RSF16, VFX, Alpha | All | Config and grip names: Moza_MA3F_generic -> MA3F, RS_F16SGRH_generic -> RSF16, Virpil_VFX_F-14 -> VFX, Virpil_Alpha -> Alpha; limiter plate suffix added | Shorter names and plate tracking | 

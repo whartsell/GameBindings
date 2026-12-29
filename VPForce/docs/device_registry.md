@@ -54,7 +54,7 @@ No plate = full ±22°. Plates are printed from VPforce's parametric model. Labe
 | Rhino | DA40-NG.* | MSFS |
 | Rhino | DA42-VI.* | MSFS |
 | Rhino | Cirrus SR-22.* | XPLANE |
-| (undecided) | DCS modules | DCS (not configured) |
+| (undecided) | Other DCS modules | DCS (not configured) |
 
 A-10C II, MB-339 and F-5E-3 currently use the Rhino through Configurator only.
 Every aircraft must have its own `joystick_device` block in the XML:

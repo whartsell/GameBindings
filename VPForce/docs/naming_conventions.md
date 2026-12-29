@@ -44,10 +44,10 @@ Letters and digits only. Drop spaces and hyphens. Keep the aircraft's customary 
 | `F16C` | F-16C | DCS (planned) |
 | `F14B` | F-14B | DCS (planned) |
 | `F4E` | F-4E | DCS (planned) |
-| `A10CII` | A-10C II | DCS (planned) |
+| `A10CII` | A-10C II | DCS |
 | `JA37` | JA 37 Viggen | DCS (planned) |
-| `MB339` | MB-339 | DCS (planned) |
-| `F5E3` | F-5E-3 | DCS (planned) |
+| `MB339` | MB-339 | DCS |
+| `F5E3` | F-5E-3 | DCS |
 
 ## FFB Configurator configs (Rhino only)
 
@@ -64,7 +64,7 @@ Location: `VPForce/Configurator/<GripToken>/`
 - If an aircraft changes plates, rename its file and update aircraft_map.md and device_registry.md.
 - One config uses one plate; a plate may be shared by several configs.
 - `<ext>` is whatever FFB Configurator exports. Don't change it.
-- An aircraft uses its grip's generic config unless a specific one exists. Record the config name in aircraft_map.md.
+- An aircraft uses its grip's generic config unless a specific one exists. Record the config name in aircraft_map.md, plus the file name if it differs.
 - A change to a generic config affects every aircraft using it. Say so in the commit message.
 
 ## TelemFFB
@@ -80,6 +80,7 @@ VPForce/
   TelemFFB/        # live user config XML, optional defaults/ reference copy
   Configurator/
     MA3F/     # one folder per grip
+  archive/         # retired files, not synced to claude.ai
   docs/            # device_registry.md, aircraft_map.md, changelog.md,
                    # ffb_rules.md, naming_conventions.md, project_instructions.md,
                    # project_setup.md

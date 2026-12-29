@@ -1,6 +1,6 @@
 # Aircraft-to-Profile-to-Device Map
 
-Baseline: `userconfig_v3.xml` (2026-12-19). Device IDs are in `device_registry.md`. Tokens and naming are in `naming_conventions.md`.
+Baseline: `userconfig_v3.xml` (2026-12-24). Device IDs are in `device_registry.md`. Tokens and naming are in `naming_conventions.md`.
 Profiles in use: `Auto User` and `User Default`.
 Sims in use: MSFS 2024, X-Plane 12, DCS (Configurator only; not yet set up in TelemFFB).
 
@@ -24,7 +24,7 @@ Sims in use: MSFS 2024, X-Plane 12, DCS (Configurator only; not yet set up in Te
 
 ## DCS (NOT YET CONFIGURED in TelemFFB)
 
-No DCS entries exist yet. Do not invent sim names, model regexes, or parameters. Fill this table in from the real entries TelemFFB writes after DCS is set up.
+No DCS entries exist in TelemFFB yet. Do not invent sim names, model regexes, or parameters. Update this table from the real entries TelemFFB writes after DCS is set up.
 
 | Module | Token | Device | Grip | Configurator config | Status |
 |---|---|---|---|---|---|

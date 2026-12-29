@@ -18,6 +18,7 @@ VPForce/
   TelemFFB/        # live user config XML (stable file name), optional defaults/ copy
   Configurator/
     MA3F/     # one folder per grip
+  archive/         # retired files, not synced to claude.ai
   docs/            # device_registry.md, aircraft_map.md, changelog.md,
                    # ffb_rules.md, naming_conventions.md, project_instructions.md,
                    # project_setup.md
@@ -63,16 +64,16 @@ VPForce/
 7. In the project, click "Sync now".
 
 ## When an aircraft needs its own Configurator config
-1. Save it as `<Grip>[_<Sim>]_<Aircraft>[_<X><Y>].<ext>` in `Configurator/<Grip>/`.
-2. In `aircraft_map.md`, change that aircraft's Configurator config from the generic config to the new file name.
+1. Save it as `<Grip>[_<Sim>]_<Aircraft>[_<X><Y>].<ext>` in `Configurator/<Grip>/`. The file name always includes the plate; shorten only the config name if it is over 19 characters (see `naming_conventions.md`).
+2. In `aircraft_map.md`, change that aircraft's Configurator config from the generic config to the new config name, plus the file name if it differs.
 3. Add a changelog entry and commit on `dev`. Merge to `main` and sync once it flies well.
 - A change to a generic config affects every aircraft that uses it. Test more than one before merging to `main`.
 
 ## Adding a new grip
-1. Create `Configurator/<GripToken>/` with a `<GripToken>.<ext>` file. Add the token to `naming_conventions.md` and the grip to `device_registry.md`.
+1. Create `Configurator/<GripToken>/` with a `<GripToken>[_<X><Y>].<ext>` file (include the plate if one is fitted). Add the token to `naming_conventions.md` and the grip to `device_registry.md`.
 2. Update the Grip and Configurator columns in `aircraft_map.md` for the aircraft that use it.
 3. Commit on `dev`. Once tested, merge to `main`, push, and click "Sync now". Then ask Claude whether it can see the new folder's files. If not, use the "Configure files" icon to add the folder.
-- Retire unused grips by moving their folders out of the synced path (e.g. `VPForce/archive/`).
+- Retire unused grips and old exports by moving them to `VPForce/archive/`, outside the synced folders.
 
 ## Setting up DCS (not done yet)
 1. Follow TelemFFB's own DCS setup instructions. Put them in `docs/` if they're in a file.
