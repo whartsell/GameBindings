@@ -199,8 +199,8 @@
     "spring_lpf_hz": 50,
     "spring_mapping": {
       "data": [
-        [-126, 0, 126],
-        [-127, 0, 127]
+        [-127, -2, 0, 2, 127],
+        [-90, -13, 0, 13, 90]
       ],
       "enable": 1
     },
@@ -236,16 +236,16 @@
     "vfx_twist_axis_cal_min": 0,
     "warbrd_twist_axis_cal_max": 255,
     "warbrd_twist_axis_cal_min": 0,
-    "x_angle_max": 3291,
-    "x_angle_min": 1147,
+    "x_angle_max": 3311,
+    "x_angle_min": 1142,
     "x_disable": 0,
     "x_input_invert": 0,
-    "y_angle_max": 2955,
-    "y_angle_min": 229,
+    "y_angle_max": 2970,
+    "y_angle_min": 222,
     "y_disable": 0,
     "y_input_invert": 1
   },
-  "export_date": "2027.01.01 17:37:53",
+  "export_date": "2027.01.01 21:48:30",
   "firmware_ver": "v1.0.18-5",
   "serial_number": "4B50574E0F00004B20004800",
   "software_ver": "v1.0.18"

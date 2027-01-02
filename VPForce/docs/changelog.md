@@ -7,6 +7,7 @@ Newest entries at the top. One entry per change or tuning session.
 `YYYY-MM-DD | Device | Sim / Aircraft | Grip | Profile | Setting: old -> new | Why | How it felt`
 
 ## Entries
+2027-01-01 | Rhino | DCS / F4E | WarBRD | n/a | WarBRD_F4E spring_mapping: linear -> [-127, -2, 0, 2, 127] / [-90, -13, 0, 13, 90], x_angle: 1147/3291 -> 1142/3311, y_angle: 229/2955 -> 222/2970 | F-4E tuning and recalibration; roll centre raised from 10 to 13 after it felt a bit soft | Feels good
 2027-01-01 | Rhino | DCS / F4E | WarBRD | n/a | Configurator config: none -> WarBRD_F4E (plate X15YF17A22; same values as WarBRD_X15YF17A22) | Starting point for F-4E tuning without TelemFFB | Not flown yet
 2026-12-28 | n/a | n/a | n/a | n/a | Docs: consistency pass on naming_conventions.md, device_registry.md, aircraft_map.md, project_setup.md and changelog.md; Moza_MA3F_Airbus.vpconf and MSFS_SR22T.xml moved to VPForce/archive/ | Keep the docs consistent with the configs; keep old files out of the claude.ai sync | n/a
 2026-12-28 | Rhino | DCS / MB339, F5E3 | WarBRD | n/a | Configurator file names: WarBRD_MB339.vpconf -> WarBRD_MB339_X15YF17A22.vpconf, WarBRD_F5E3.vpconf -> WarBRD_F5E3_X15YF17A22.vpconf (config names and values unchanged); naming rule updated | Show the plate when picking a config file | n/a
@@ -46,7 +47,6 @@ Newest entries at the top. One entry per change or tuning session.
 ## Open items
 
 - DCS: not set up in TelemFFB. Setup order suggestion: F/A-18C first, then F-16C, F-14B, F-4E, A-10C II, JA 37 Viggen. Decide device, grip, and Configurator config per module before writing any force values.
-- F-4E (DCS, Rhino): WarBRD_F4E still has the calibration from WarBRD_X15YF17A22. Check that roll and pitch reach full travel with the plate fitted; recalibrate and re-export if not.
 - DA40-NG (Rhino): trim-follow curves look nearly flat (most `offs` values around 0.00x, even at 110 and 125.8 kt). Possibly recorded without stick movement. Recalibrate and compare with the SR22T curves.
 - A2A PA-24 (Moza): damper/inertia, droop, max elevator/aileron coefficients, engine rumble, and runway rumble tuned (2026-12-19/20). Remaining: gear and flap effects, expo, trim-follow calibration. Test at low force first.
 - Baron 58 (Moza): runway_rumble_intensity 0.56 (GUI 14%) is below the 22% default but looked high next to its other effects. Check feel, especially on roll (9 Nm).

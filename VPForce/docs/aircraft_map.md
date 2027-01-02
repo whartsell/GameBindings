@@ -31,7 +31,7 @@ No DCS entries exist in TelemFFB yet. Do not invent sim names, model regexes, or
 | F/A-18C | FA18C | TBD | TBD | TBD | Not configured |
 | F-16C | F16C | TBD | TBD | TBD | Not configured |
 | F-14B | F14B | TBD | TBD | TBD | Not configured |
-| F-4E | F4E | Rhino | WarBRD | WarBRD_F4E (file WarBRD_F4E_X15YF17A22.vpconf) | Configurator only (no TelemFFB); config exported, not flight tested or tuned yet |
+| F-4E | F4E | Rhino | WarBRD | WarBRD_F4E (file WarBRD_F4E_X15YF17A22.vpconf) | Configurator only (no TelemFFB); initial tuning done and flight tested |
 | A-10C II | A10CII | Rhino | RSF16 | RSF16_X15YF17A22 | Configurator only (no TelemFFB); initial tuning done and flight tested |
 | JA 37 Viggen | JA37 | TBD | TBD | TBD | Not configured |
 | MB-339 | MB339 | Rhino | WarBRD | WarBRD_MB339 (file WarBRD_MB339_X15YF17A22.vpconf) | Configurator only (no TelemFFB); initial tuning done and flight tested |
