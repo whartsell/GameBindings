@@ -43,7 +43,7 @@ Letters and digits only. Drop spaces and hyphens. Keep the aircraft's customary 
 | `FA18C` | F/A-18C | DCS (planned) |
 | `F16C` | F-16C | DCS (planned) |
 | `F14B` | F-14B | DCS (planned) |
-| `F4E` | F-4E | DCS (planned) |
+| `F4E` | F-4E | DCS |
 | `A10CII` | A-10C II | DCS |
 | `JA37` | JA 37 Viggen | DCS (planned) |
 | `MB339` | MB-339 | DCS |

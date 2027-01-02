@@ -31,7 +31,7 @@ No DCS entries exist in TelemFFB yet. Do not invent sim names, model regexes, or
 | F/A-18C | FA18C | TBD | TBD | TBD | Not configured |
 | F-16C | F16C | TBD | TBD | TBD | Not configured |
 | F-14B | F14B | TBD | TBD | TBD | Not configured |
-| F-4E | F4E | TBD | TBD | TBD | Not configured |
+| F-4E | F4E | Rhino | WarBRD | WarBRD_F4E (file WarBRD_F4E_X15YF17A22.vpconf) | Configurator only (no TelemFFB); config exported, not flight tested or tuned yet |
 | A-10C II | A10CII | Rhino | RSF16 | RSF16_X15YF17A22 | Configurator only (no TelemFFB); initial tuning done and flight tested |
 | JA 37 Viggen | JA37 | TBD | TBD | TBD | Not configured |
 | MB-339 | MB339 | Rhino | WarBRD | WarBRD_MB339 (file WarBRD_MB339_X15YF17A22.vpconf) | Configurator only (no TelemFFB); initial tuning done and flight tested |
@@ -49,8 +49,8 @@ Planning notes (guidance only):
 
 ## Grips
 - Rule: each aircraft uses exactly one grip. The grip is an attribute of the aircraft entry.
-- Currently every configured MSFS and X-Plane aircraft uses the Moza MA3F grip. DCS A-10C II uses RSF16. DCS MB-339 and F-5E-3 are assigned WarBRD.
-- Configurator config (Rhino only): the grip's generic config unless an aircraft-specific config exists. All MSFS and X-Plane Rhino aircraft currently share `MA3F_X15YF17A22`; DCS A-10C II uses `RSF16_X15YF17A22`. DCS MB-339 uses the aircraft-specific `WarBRD_MB339` and DCS F-5E-3 uses `WarBRD_F5E3` (both plate X15YF17A22).
+- Currently every configured MSFS and X-Plane aircraft uses the Moza MA3F grip. DCS A-10C II uses RSF16. DCS MB-339, F-5E-3 and F-4E are assigned WarBRD.
+- Configurator config (Rhino only): the grip's generic config unless an aircraft-specific config exists. All MSFS and X-Plane Rhino aircraft currently share `MA3F_X15YF17A22`; DCS A-10C II uses `RSF16_X15YF17A22`. DCS MB-339 uses the aircraft-specific `WarBRD_MB339`, DCS F-5E-3 uses `WarBRD_F5E3` and DCS F-4E uses `WarBRD_F4E` (all plate X15YF17A22).
 - A change to a generic config affects every aircraft that uses it.
 - When an aircraft's grip is replaced: update the Grip and Configurator columns, add a changelog entry, and treat that aircraft's TelemFFB values as unverified until re-tested.
 
